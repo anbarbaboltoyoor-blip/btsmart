@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>کیت طراحی — بابل طیور ۱.۱.۳۵</title>
+<style>
+  @font-face{font-family:'Vazirmatn';src:url('/fonts/Vazirmatn-Variable.woff2') format('woff2');font-weight:100 900;font-display:block}
+  :root{
+    --brand:#b40f23; --brand-600:#9d0c1e; --brand-700:#7d0918; --brand-50:#fdf2f3; --brand-100:#fbe3e6; --brand-200:#f5c3ca;
+    --ink:#171b22; --ink-2:#343c48; --muted:#69717e; --muted-2:#9aa1ac;
+    --line:#e6e8ec; --line-2:#d7dbe2; --bg:#f4f5f7; --panel:#fff; --panel-2:#f9fafb; --soft:#eef0f3;
+    --green:#0f7a4e; --green-bg:#e8f6ef; --blue:#2457a6; --blue-bg:#edf3fd;
+    --amber:#975f00; --amber-bg:#fff4dc; --purple:#6b3fbf; --purple-bg:#f3eefc; --red:#b4232d; --red-bg:#fdeef0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:48px;background:#fff;color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;font-size:14px;line-height:1.75}
+  h1{font-size:26px;margin:0 0 4px}
+  .sub{color:var(--muted);font-size:12.5px;margin-bottom:34px}
+  h2{font-size:17px;margin:38px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .sw{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .chip{height:64px}
+  .meta{padding:8px 10px;font-size:11px;line-height:1.6}
+  .meta b{display:block;font-size:11.5px}
+  .meta span{color:var(--muted);font-family:ui-monospace,Consolas,monospace;direction:ltr;display:block}
+  .rows{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+  .row{display:flex;align-items:center;gap:14px;padding:9px 12px;border:1px solid var(--line);border-radius:12px}
+  .row .dot{width:34px;height:34px;border-radius:10px;flex:0 0 34px}
+  .row code{margin-inline-start:auto;font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--muted);direction:ltr}
+  table.ty{width:100%;border-collapse:collapse}
+  table.ty td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+  table.ty td:first-child{width:150px;color:var(--muted);font-size:11.5px;font-family:ui-monospace,Consolas,monospace;direction:ltr}
+  table.ty td:nth-child(2){width:90px;color:var(--muted);font-size:11.5px;direction:ltr;font-family:ui-monospace,Consolas,monospace}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .card{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--panel)}
+  .comp{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .btn{border:0;border-radius:12px;padding:10px 18px;font-family:inherit;font-size:13px;font-weight:600;cursor:default}
+  .btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(180,15,35,.18)}
+  .btn.ghost{background:#fff;color:var(--ink-2);border:1px solid var(--line-2)}
+  .btn.danger{background:var(--red-bg);color:var(--red);border:1px solid #f6cdd3}
+  .field{min-width:250px}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:6px}
+  .field input{width:100%;padding:10px 12px;border:1px solid var(--line-2);border-radius:12px;font-family:inherit;font-size:13px;background:#fff}
+  .field input:focus{outline:2px solid #47536b;outline-offset:1px;box-shadow:0 0 0 3px rgba(71,83,107,.16)}
+  .pill{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
+  .p-green{background:var(--green-bg);color:var(--green)}
+  .p-blue{background:var(--blue-bg);color:var(--blue)}
+  .p-amber{background:var(--amber-bg);color:var(--amber)}
+  .p-purple{background:var(--purple-bg);color:var(--purple)}
+  .p-red{background:var(--red-bg);color:var(--red)}
+  .sp{display:flex;align-items:flex-end;gap:18px;margin-top:6px}
+  .sp div{text-align:center;font-size:11px;color:var(--muted);font-family:ui-monospace,Consolas,monospace}
+  .sp i{display:block;background:var(--brand-200);border-radius:4px;margin-bottom:6px}
+  .mini{width:100%;border-collapse:collapse;font-size:12px}
+  .mini th{background:var(--panel-2);color:var(--ink-2);font-weight:600;font-size:11.5px;padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}
+  .mini td{padding:8px 10px;border-bottom:1px solid var(--line)}
+  .note{margin-top:34px;padding:14px 16px;border:1px dashed var(--line-2);border-radius:12px;font-size:12px;color:var(--muted);background:var(--panel-2)}
+</style>
+</head>
+<body>
+  <h1>کیت طراحی رابط — سامانهٔ عملیات بابل طیور</h1>
+  <div class="sub">نسخهٔ ۱.۱.۳۵ • تمام مقادیر مستقیماً از <code>public/theme.css</code> و <code>public/design.css</code> استخراج شده‌اند • قلم: Vazirmatn (Variable)</div>
+
+  <h2>۱) مقیاس رنگ برند</h2>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#b40f23"></div><div class="meta"><b>برند اصلی</b><span>--bt-brand #B40F23</span></div></div>
+    <div class="sw"><div class="chip" style="background:#9d0c1e"></div><div class="meta"><b>برند ۶۰۰ (هاور)</b><span>--bt-brand-600 #9D0C1E</span></div></div>
+    <div class="sw"><div class="chip" style="background:#7d0918"></div><div class="meta"><b>برند ۷۰۰ (فشار)</b><span>--bt-brand-700 #7D0918</span></div></div>
+    <div class="sw"><div class="chip" style="background:#f5c3ca"></div><div class="meta"><b>برند ۲۰۰</b><span>--bt-brand-200 #F5C3CA</span></div></div>
+    <div class="sw"><div class="chip" style="background:#fbe3e6"></div><div class="meta"><b>برند ۱۰۰</b><span>--bt-brand-100 #FBE3E6</span></div></div>
+    <div class="sw"><div class="chip" style="background:#fdf2f3"></div><div class="meta"><b>برند ۵۰ (پس‌زمینه)</b><span>--bt-brand-50 #FDF2F3</span></div></div>
+  </div>
+
+  <h2>۲) متن، سطح و خط</h2>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#171b22"></div><div class="meta"><b>متن اصلی</b><span>--bt-ink #171B22</span></div></div>
+    <div class="sw"><div class="chip" style="background:#343c48"></div><div class="meta"><b>متن ثانویه</b><span>--bt-ink-2 #343C48</span></div></div>
+    <div class="sw"><div class="chip" style="background:#69717e"></div><div class="meta"><b>متن کم‌رنگ</b><span>--bt-muted #69717E</span></div></div>
+    <div class="sw"><div class="chip" style="background:#9aa1ac"></div><div class="meta"><b>متن غیرفعال</b><span>--bt-muted-2 #9AA1AC</span></div></div>
+    <div class="sw"><div class="chip" style="background:#e6e8ec"></div><div class="meta"><b>خط</b><span>--bt-line #E6E8EC</span></div></div>
+    <div class="sw"><div class="chip" style="background:#d7dbe2"></div><div class="meta"><b>خط پررنگ</b><span>--bt-line-2 #D7DBE2</span></div></div>
+    <div class="sw"><div class="chip" style="background:#f4f5f7"></div><div class="meta"><b>پس‌زمینهٔ اپ</b><span>--bt-bg #F4F5F7</span></div></div>
+    <div class="sw"><div class="chip" style="background:#ffffff;border-bottom:1px solid #e6e8ec"></div><div class="meta"><b>کارت/پنل</b><span>--bt-panel #FFFFFF</span></div></div>
+    <div class="sw"><div class="chip" style="background:#f9fafb"></div><div class="meta"><b>پنل ۲</b><span>--bt-panel-2 #F9FAFB</span></div></div>
+    <div class="sw"><div class="chip" style="background:#eef0f3"></div><div class="meta"><b>سطح نرم</b><span>--bt-soft #EEF0F3</span></div></div>
+    <div class="sw"><div class="chip" style="background:#171a21"></div><div class="meta"><b>ریل تیره</b><span>--bt-rail-bg #171A21</span></div></div>
+    <div class="sw"><div class="chip" style="background:#1e222b"></div><div class="meta"><b>ریل تیره ۲</b><span>--bt-rail-bg-2 #1E222B</span></div></div>
+  </div>
+
+  <h2>۳) رنگ‌های معنادار (متن روی پس‌زمینهٔ خودش)</h2>
+  <div class="rows">
+    <div class="row"><span class="dot" style="background:#e8f6ef"></span><b style="color:#0f7a4e">تأیید / تحویل — تأیید شد</b><code>#0F7A4E / #E8F6EF</code></div>
+    <div class="row"><span class="dot" style="background:#edf3fd"></span><b style="color:#2457a6">اطلاع / در حال انجام — در جریان</b><code>#2457A6 / #EDF3FD</code></div>
+    <div class="row"><span class="dot" style="background:#fff4dc"></span><b style="color:#975f00">هشدار / در انتظار — در انتظار</b><code>#975F00 / #FFF4DC</code></div>
+    <div class="row"><span class="dot" style="background:#f3eefc"></span><b style="color:#6b3fbf">ویژه / ارجاع — ارجاع‌شده</b><code>#6B3FBF / #F3EEFC</code></div>
+    <div class="row"><span class="dot" style="background:#fdeef0"></span><b style="color:#b4232d">خطا / لغو — لغو شد</b><code>#B4232D / #FDEEF0</code></div>
+    <div class="row"><span class="dot" style="background:#fdf2f3"></span><b style="color:#b40f23">پیل آیتم فعال منو</b><code>#B40F23 / #FDF2F3</code></div>
+  </div>
+
+  <h2>۴) تایپوگرافی</h2>
+  <table class="ty">
+    <tr><td>--bt-fs-2xl</td><td>26 / 45</td><td style="font-size:26px;font-weight:700">داشبورد فروش — ۱۲۳۴ سفارش</td></tr>
+    <tr><td>--bt-fs-xl</td><td>21 / 36</td><td style="font-size:21px;font-weight:700">سفارش‌های در جریان — ۱۷٬۶۷۰٬۰۰۰ ریال</td></tr>
+    <tr><td>--bt-fs-lg</td><td>17 / 30</td><td style="font-size:17px;font-weight:600">عنوان کارت — ۲۹۱ کیلوگرم</td></tr>
+    <tr><td>--bt-fs-md</td><td>15.5 / 27</td><td style="font-size:15.5px">متن برجستهٔ پنل — نام مشتری: فروشگاه امید</td></tr>
+    <tr><td>--bt-fs (base)</td><td>14 / 24.5</td><td style="font-size:14px">متن اصلی جدول و فرم — ثبت سفارش در ۱۴۰۵/۰۹/۱۷</td></tr>
+    <tr><td>--bt-fs-sm</td><td>12.5 / 22</td><td style="font-size:12.5px">زیرنویس و توضیح — آخرین به‌روزرسانی: ۰۸:۳۹</td></tr>
+    <tr><td>--bt-fs-xs</td><td>11.5 / 20</td><td style="font-size:11.5px;color:#69717e">برچسب و نشان — فاکتور ۱۰۲۴ • پلاک ۱۲ ب ۳۴۵</td></tr>
+  </table>
+
+  <h2>۵) شعاع گوشه و سایه</h2>
+  <div class="cards">
+    <div class="card"><div style="height:56px;border-radius:8px;background:#fdf2f3;border:1px solid #f5c3ca"></div><div class="meta" style="padding:8px 0 0"><b>شعاع کوچک</b><span>--bt-r-sm 8px</span></div></div>
+    <div class="card"><div style="height:56px;border-radius:12px;background:#fdf2f3;border:1px solid #f5c3ca"></div><div class="meta" style="padding:8px 0 0"><b>شعاع پایه (دکمه/فیلد)</b><span>--bt-r 12px</span></div></div>
+    <div class="card"><div style="height:56px;border-radius:16px;background:#fdf2f3;border:1px solid #f5c3ca"></div><div class="meta" style="padding:8px 0 0"><b>شعاع بزرگ (کارت)</b><span>--bt-r-lg 16px</span></div></div>
+    <div class="card" style="box-shadow:0 8px 24px rgba(16,24,40,.08)"><div style="height:56px;border-radius:8px;background:#fff;border:1px solid #e6e8ec"></div><div class="meta" style="padding:8px 0 0"><b>سایهٔ کارت</b><span>--bt-sh-md 0 8 24 .08</span></div></div>
+  </div>
+
+  <h2>۶) مقیاس فاصله</h2>
+  <div class="sp">
+    <div><i style="width:4px;height:4px"></i>4</div><div><i style="width:8px;height:8px"></i>8</div><div><i style="width:12px;height:12px"></i>12</div>
+    <div><i style="width:16px;height:16px"></i>16</div><div><i style="width:24px;height:24px"></i>24</div><div><i style="width:32px;height:32px"></i>32</div>
+    <div><i style="width:48px;height:48px"></i>48</div><div><i style="width:64px;height:64px"></i>64</div>
+  </div>
+
+  <h2>۷) کامپوننت‌های نمونه</h2>
+  <div class="comp" style="margin-bottom:18px">
+    <button class="btn primary">ثبت سفارش</button>
+    <button class="btn ghost">انصراف</button>
+    <button class="btn danger">لغو سفارش</button>
+    <span class="pill p-green">تحویل شد</span>
+    <span class="pill p-blue">در جریان</span>
+    <span class="pill p-amber">در انتظار</span>
+    <span class="pill p-purple">ارجاع‌شده</span>
+    <span class="pill p-red">لغو شد</span>
+  </div>
+  <div class="comp" style="margin-bottom:22px">
+    <div class="field"><label>نام فروشگاه</label><input value="فروشگاه امید" readonly></div>
+    <div class="field"><label>مبلغ (ریال)</label><input value="17,670,000" readonly></div>
+  </div>
+
+  <table class="mini">
+    <thead><tr><th>شمارهٔ سفارش</th><th>مشتری</th><th>نوع</th><th>مبلغ</th><th>وضعیت</th></tr></thead>
+    <tbody>
+      <tr><td>۱۰۲۴</td><td>فروشگاه امید</td><td>حضوری</td><td>۱۷٬۶۷۰٬۰۰۰</td><td><span class="pill p-blue">در جریان</span></td></tr>
+      <tr><td>۱۰۲۳</td><td>فروشگاه نور</td><td>غیرحضوری</td><td>۹٬۲۴۰٬۰۰۰</td><td><span class="pill p-amber">در انتظار</span></td></tr>
+      <tr><td>۱۰۲۲</td><td>پخش مرکزی</td><td>غلط‌گیر</td><td>۴٬۵۰۰٬۰۰۰</td><td><span class="pill p-green">تحویل شد</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    قاعده‌های ثابت رابط: راست‌به‌چپ کامل (RTL)، بدون سرریز افقی در ۳۹۰/۸۳۴/۱۴۴۰، هدف لمسی حداقل ۴۴px در موبایل و ۴۰px در تبلت، ارقام فارسی در همهٔ متن‌های نمایشی، و کنتراست متن حداقل ۴٫۵:۱.
+  </div>
+</body>
+</html>

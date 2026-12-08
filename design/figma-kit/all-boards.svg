@@ -1,0 +1,732 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="5284" viewBox="0 0 1440 5284" direction="rtl">
+<title>کیت طراحی بابل طیور ۱.۱.۳۵ — همهٔ نماها</title>
+<defs>
+  <linearGradient id="railGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b40f23"/><stop offset="1" stop-color="#7d0918"/></linearGradient>
+  <linearGradient id="loginBg" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#b40f23"/><stop offset="1" stop-color="#8d0b1b"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1440" height="5284" fill="#ffffff"/>
+<text x="1400" y="56" font-family="Vazirmatn, Tahoma, sans-serif" font-size="30" font-weight="800" fill="#171b22" text-anchor="start" direction="rtl">کیت طراحی رابط — سامانهٔ عملیات بابل طیور</text>
+<text x="1400" y="86" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" fill="#69717e" text-anchor="start" direction="rtl">نسخهٔ ۱.۱.۳۵ • قلم Vazirmatn • راست‌به‌چپ • ۱۴۴۰ / ۸۳۴ / ۳۹۰</text>
+<rect x="0" y="94" width="1440" height="1" fill="#e6e8ec"/>
+<g id="a1-login" data-name="۱) صفحهٔ ورود">
+<text x="1400" y="106" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">۱) صفحهٔ ورود</text>
+<rect x="-41" y="119" width="1442" height="902" rx="20" fill="none" stroke="#d7dbe2"/>
+<g transform="translate(-40, 120)">
+
+
+
+<rect x="0" y="0" width="1440" height="900" fill="url(#loginBg)"/>
+<circle cx="120" cy="120" r="210" fill="#fff" opacity="0.04"/>
+<circle cx="1290" cy="470" r="190" fill="#fff" opacity="0.05"/>
+<circle cx="300" cy="840" r="150" fill="#fff" opacity="0.04"/>
+<g id="brand-block" data-name="نشان و عنوان">
+<circle cx="720" cy="98" r="44" fill="#ffffff"/>
+<circle cx="720" cy="98" r="36" fill="#b40f23"/>
+<text x="720" y="110" font-family="Vazirmatn, Tahoma, sans-serif" font-size="38" font-weight="800" fill="#fff" text-anchor="middle" direction="rtl">ب</text>
+<text x="720" y="186" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">کشتارگاه صنعتی بابل طیور</text>
+<rect x="620" y="208" width="200" height="30" rx="15" fill="#ffffff" opacity="0.16"/>
+<text x="710" y="228" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl">سامانهٔ یکپارچهٔ عملیات</text>
+<circle cx="802" cy="223" r="4" fill="#3ddc97"/>
+</g>
+<g id="login-card" data-name="کارت ورود">
+<rect x="506" y="296" width="428" height="400" rx="20" fill="#ffffff" stroke="#ffffff" stroke-width="1" opacity="0.13"/>
+<text x="910" y="344" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="start" direction="rtl">خوش آمدید</text>
+<text x="910" y="374" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.9">برای ورود، حساب کاربری واحد خود را وارد کنید.</text>
+<text x="910" y="424" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="start" direction="rtl">نام کاربری</text>
+<rect x="534" y="436" width="372" height="50" rx="12" fill="#ffffff"/>
+<g><circle cx="880" cy="458.025" r="2.72" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/><path d="M874.9 466.27 q0 -4.675000000000001 5.1 -4.675000000000001 q5.1 0 5.1 4.675000000000001" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="858" y="467" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">نام کاربری</text>
+<text x="910" y="506" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="start" direction="rtl">رمز عبور</text>
+<rect x="534" y="518" width="372" height="50" rx="12" fill="#ffffff"/>
+<g><rect x="875.325" y="542.575" width="9.350000000000001" height="6.800000000000001" rx="1.53" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/><path d="M877.28 542.575 L877.28 539.43 q2.72 -3.57 5.44 0 L882.72 542.575" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="856" y="549" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">رمز عبور</text>
+<g><rect x="555.875" y="542.625" width="8.25" height="6" rx="1.3499999999999999" fill="none" stroke="#9d0c1e" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/><path d="M557.6 542.625 L557.6 539.85 q2.4 -3.15 4.8 0 L562.4 542.625" fill="none" stroke="#9d0c1e" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="534" y="602" width="372" height="50" rx="12" fill="#ffffff"/>
+<text x="736" y="634" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">ورود</text>
+<text x="694" y="634" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="login-footer" data-name="پانویس نسخه">
+<rect x="570" y="846" width="300" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="720" y="866" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl">تهیه شده توسط واحد انفورماتیک بابل طیور • نسخهٔ ۱.۱.۳۵</text>
+</g>
+
+</g>
+</g>
+<g id="a2-sales-dashboard" data-name="۲) داشبورد فروش">
+<text x="1400" y="1102" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">۲) داشبورد فروش</text>
+<rect x="-41" y="1115" width="1442" height="902" rx="20" fill="none" stroke="#d7dbe2"/>
+<g transform="translate(-40, 1116)">
+
+
+
+<rect x="0" y="0" width="1440" height="900" fill="#f4f5f7"/>
+<rect x="1200" y="0" width="240" height="900" fill="url(#railGrad)"/>
+<g id="rail-brand" data-name="نشان و نام برند">
+<circle cx="1320" cy="54" r="30" fill="#ffffff" opacity="0.14"/>
+<circle cx="1320" cy="54" r="26" fill="#ffffff"/>
+<text x="1320" y="65" font-family="Vazirmatn, Tahoma, sans-serif" font-size="30" font-weight="800" fill="#b40f23" text-anchor="middle" direction="rtl">ب</text>
+<text x="1320" y="106" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">بابل طیور</text>
+<text x="1320" y="126" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl" opacity="0.8">سامانهٔ یکپارچهٔ عملیات</text>
+</g>
+<g id="rail-datetime" data-name="ساعت و تاریخ شمسی">
+<rect x="1220" y="146" width="200" height="62" rx="14" fill="#ffffff" opacity="0.13"/>
+<text x="1406" y="172" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.85">سه‌شنبه</text>
+<text x="1406" y="196" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.85">۱۴۰۵/۰۹/۱۷</text>
+<text x="1234" y="186" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="end" direction="rtl">۰۸:۳۹</text>
+</g>
+<g id="rail-nav" data-name="منوی ناوبری">
+<text x="1406" y="220" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.65">فروش</text>
+<g id="nav-0" data-name="منو — داشبورد">
+<rect x="1212" y="232" width="216" height="38" rx="12" fill="#ffffff"/>
+<rect x="1404" y="239" width="24" height="24" rx="8" fill="#fdf2f3" opacity="1"/>
+<g><path d="M1411.1 250.3 L1411.1 255.34 L1420.9 255.34 L1420.9 250.3 Z" fill="none" stroke="#b40f23" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1410.4 250.3 L1412.15 246.66 L1419.85 246.66 L1421.6 250.3 Z" fill="none" stroke="#b40f23" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="257" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#b40f23" text-anchor="start" direction="rtl" opacity="1">داشبورد</text>
+</g>
+<g id="nav-1" data-name="منو — حضوری">
+<rect x="1404" y="283" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><circle cx="1416" cy="292.55" r="2.24" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 299.34 q0 -3.8500000000000005 4.2 -3.8500000000000005 q4.2 0 4.2 3.8500000000000005" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="301" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">حضوری</text>
+<text x="1424" y="301" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-2" data-name="منو — غیرحضوری">
+<rect x="1404" y="327" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1412.15 334.8 l3.5 0 0 3.5 -1.75 1.4000000000000001 q2.4499999999999997 4.2 5.95 5.95 l1.4000000000000001 -1.75 3.5 0 0 3.5 q-6.3 1.75 -12.950000000000001 -4.8999999999999995 q-6.3 -6.3 -4.8999999999999995 -11.200000000000001z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="345" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">غیرحضوری</text>
+<text x="1424" y="345" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-3" data-name="منو — فروشگاه">
+<rect x="1404" y="371" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1411.1 382.3 L1411.1 387.34 L1420.9 387.34 L1420.9 382.3 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1410.4 382.3 L1412.15 378.66 L1419.85 378.66 L1421.6 382.3 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="389" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">فروشگاه</text>
+<text x="1424" y="389" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-4" data-name="منو — تسویه">
+<rect x="1404" y="415" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1412.5" y="422.45" width="7" height="9.1" rx="0.84" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1414.25 425.04 L1417.75 425.04 M1414.25 427 L1417.75 427 M1414.25 428.96 L1416.7 428.96" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="433" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">تسویه</text>
+<text x="1424" y="433" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-5" data-name="منو — پخش">
+<rect x="1404" y="459" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1416 466.66 L1420.76 469.25 L1420.76 473.1 L1416 475.76 L1411.24 473.1 L1411.24 469.25 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.24 469.25 L1416 471.84 L1420.76 469.25 M1416 471.84 L1416 475.76" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="477" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">پخش</text>
+<text x="1424" y="477" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-6" data-name="منو — در جریان">
+<rect x="1404" y="503" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1411.8 513.25 L1419.85 513.25 M1417.54 511.15 L1419.85 513.25 L1417.54 515.35" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1420.2 517.45 L1412.15 517.45 M1414.46 515.35 L1412.15 517.45 L1414.46 519.55" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="521" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">در جریان</text>
+<text x="1424" y="521" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-7" data-name="منو — سفارش آتی">
+<rect x="1404" y="547" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1411.8" y="555.5" width="8.4" height="8.049999999999999" rx="1.05" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 558.3 L1420.2 558.3 M1414.04 553.96 L1414.04 556.06 M1417.96 553.96 L1417.96 556.06" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="565" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">سفارش آتی</text>
+<text x="1424" y="565" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-8" data-name="منو — سوابق">
+<rect x="1404" y="591" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1411.8" y="599.5" width="8.4" height="8.049999999999999" rx="1.05" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 602.3 L1420.2 602.3 M1414.04 597.96 L1414.04 600.06 M1417.96 597.96 L1417.96 600.06" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="609" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">سوابق</text>
+<text x="1424" y="609" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-9" data-name="منو — مشتریان">
+<rect x="1404" y="635" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><circle cx="1416" cy="644.55" r="2.24" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 651.34 q0 -3.8500000000000005 4.2 -3.8500000000000005 q4.2 0 4.2 3.8500000000000005" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="653" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">مشتریان</text>
+<text x="1424" y="653" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-10" data-name="منو — محصولات">
+<rect x="1404" y="679" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1416 686.66 L1420.76 689.25 L1420.76 693.1 L1416 695.76 L1411.24 693.1 L1411.24 689.25 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.24 689.25 L1416 691.84 L1420.76 689.25 M1416 691.84 L1416 695.76" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="697" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">محصولات</text>
+<text x="1424" y="697" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-11" data-name="منو — گزارش">
+<rect x="1404" y="723" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1412.5" y="730.45" width="7" height="9.1" rx="0.84" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1414.25 733.04 L1417.75 733.04 M1414.25 735 L1417.75 735 M1414.25 736.96 L1416.7 736.96" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="741" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">گزارش</text>
+<text x="1424" y="741" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+</g>
+<g id="rail-art" data-name="بافت تزئینی">
+<circle cx="1308" cy="860" r="120" fill="#fff" opacity="0.05"/>
+<circle cx="1308" cy="860" r="78" fill="#fff" opacity="0.05"/>
+</g>
+<g id="header" data-name="سرصفحه">
+<rect x="0" y="0" width="1200" height="72" fill="#ffffff"/>
+<rect x="0" y="71" width="1200" height="1" fill="#e6e8ec"/>
+<rect x="1196" y="16" width="4" height="40" rx="2" fill="#b40f23"/>
+<text x="1176" y="40" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">داشبورد فروش</text>
+<text x="1176" y="60" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">نمای خلاصهٔ کارتابل فروش</text>
+<g id="header-actions" data-name="ابزارهای سرصفحه">
+<rect x="22" y="18" width="96" height="36" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="88" y="41" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">خروج</text>
+<circle cx="148" cy="36" r="18" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><rect x="143.05" y="35.55" width="9.9" height="7.2" rx="1.6199999999999999" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M145.12 35.55 L145.12 32.22 q2.88 -3.78 5.76 0 L150.88 35.55" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="192" cy="36" r="18" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><path d="M187.05 38.25 q1.8 -1.8 1.8 -4.05 q0 -5.3999999999999995 3.15 -5.3999999999999995 q3.15 0 3.15 5.3999999999999995 q0 2.25 1.8 4.05z" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M190.38 40.5 q1.6199999999999999 2.25 3.2399999999999998 0" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="203" cy="22" r="9" fill="#b40f23"/>
+<text x="203" y="26" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">۱</text>
+</g>
+</g>
+<g id="cards" data-name="شبکهٔ کارت‌های داشبورد">
+<g id="card-onsite" data-name="کارت ورودی حضوری">
+<rect x="908" y="104" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="920" y="116" width="32" height="28" rx="8" fill="#fdf2f3"/>
+<text x="936" y="136" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">۰۱</text>
+<rect x="1104" y="116" width="56" height="56" rx="16" fill="#b40f23"/>
+<g><circle cx="1132" cy="138.15" r="4.68" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1123.94 152.06 q0 -6.5 8.06 -6.5 q8.06 0 8.06 6.5" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1160" y="208" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">ورودی حضوری</text>
+<text x="1160" y="254" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۰</text>
+<rect x="924" y="278" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="1117.52" y="278" width="42.48" height="6" rx="3" fill="#b40f23"/>
+<circle cx="1157" cy="281" r="5" fill="#b40f23"/>
+<text x="1160" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#b40f23" text-anchor="start" direction="rtl">مشاهدهٔ ورودی حضوری</text>
+<text x="928" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-remote" data-name="کارت سفارش غیرحضوری">
+<rect x="620" y="104" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="632" y="116" width="32" height="28" rx="8" fill="#edf3fd"/>
+<text x="648" y="136" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">۰۲</text>
+<rect x="816" y="116" width="56" height="56" rx="16" fill="#2457a6"/>
+<g><path d="M836.85 136.2 l6.5 0 0 6.5 -3.25 2.6 q4.55 7.8 11.049999999999999 11.049999999999999 l2.6 -3.25 6.5 0 0 6.5 q-11.700000000000001 3.25 -24.05 -9.1 q-11.700000000000001 -11.700000000000001 -9.1 -20.8z" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="872" y="208" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">سفارش غیرحضوری</text>
+<text x="872" y="254" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۰</text>
+<rect x="636" y="278" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="820.08" y="278" width="51.92" height="6" rx="3" fill="#2457a6"/>
+<circle cx="869" cy="281" r="5" fill="#2457a6"/>
+<text x="872" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#2457a6" text-anchor="start" direction="rtl">مشاهدهٔ سفارش غیرحضوری</text>
+<text x="640" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-progress" data-name="کارت در جریان">
+<rect x="332" y="104" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="344" y="116" width="32" height="28" rx="8" fill="#fff4dc"/>
+<text x="360" y="136" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#975f00" text-anchor="middle" direction="rtl">۰۳</text>
+<rect x="528" y="116" width="56" height="56" rx="16" fill="#975f00"/>
+<g><path d="M548.2 140.75 L563.15 140.75 M558.86 136.85 L563.15 140.75 L558.86 144.65" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M563.8 148.55 L548.85 148.55 M553.14 144.65 L548.85 148.55 L553.14 152.45" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="584" y="208" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">در جریان</text>
+<text x="584" y="254" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۲</text>
+<rect x="348" y="278" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="454.2" y="278" width="129.8" height="6" rx="3" fill="#975f00"/>
+<circle cx="581" cy="281" r="5" fill="#975f00"/>
+<text x="584" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#975f00" text-anchor="start" direction="rtl">مشاهدهٔ در جریان</text>
+<text x="352" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#975f00" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-stores" data-name="کارت فروشگاه‌ها">
+<rect x="44" y="104" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="56" y="116" width="32" height="28" rx="8" fill="#fdf2f3"/>
+<text x="72" y="136" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">۰۴</text>
+<rect x="240" y="116" width="56" height="56" rx="16" fill="#b40f23"/>
+<g><path d="M258.9 142.7 L258.9 152.06 L277.1 152.06 L277.1 142.7 Z" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M257.6 142.7 L260.85 135.94 L275.15 135.94 L278.4 142.7 Z" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="296" y="208" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه‌ها</text>
+<text x="296" y="254" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۱</text>
+<rect x="60" y="278" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="196.88" y="278" width="99.12" height="6" rx="3" fill="#b40f23"/>
+<circle cx="293" cy="281" r="5" fill="#b40f23"/>
+<text x="296" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#b40f23" text-anchor="start" direction="rtl">مشاهدهٔ فروشگاه‌ها</text>
+<text x="64" y="310" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-ready" data-name="کارت آمادهٔ تسویه">
+<rect x="908" y="348" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="920" y="360" width="32" height="28" rx="8" fill="#e8f6ef"/>
+<text x="936" y="380" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">۰۵</text>
+<rect x="1104" y="360" width="56" height="56" rx="16" fill="#0f7a4e"/>
+<g><rect x="1125.5" y="379.55" width="13" height="16.900000000000002" rx="1.56" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1128.75 384.36 L1135.25 384.36 M1128.75 388 L1135.25 388 M1128.75 391.64 L1133.3 391.64" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1160" y="452" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">آمادهٔ تسویه</text>
+<text x="1160" y="498" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۱</text>
+<rect x="924" y="522" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="1065.6" y="522" width="94.4" height="6" rx="3" fill="#0f7a4e"/>
+<circle cx="1157" cy="525" r="5" fill="#0f7a4e"/>
+<text x="1160" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#0f7a4e" text-anchor="start" direction="rtl">مشاهدهٔ آمادهٔ تسویه</text>
+<text x="928" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-today" data-name="کارت روزهای آتی">
+<rect x="620" y="348" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="632" y="360" width="32" height="28" rx="8" fill="#edf3fd"/>
+<text x="648" y="380" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">۰۶</text>
+<rect x="816" y="360" width="56" height="56" rx="16" fill="#2457a6"/>
+<g><rect x="836.2" y="381.5" width="15.6" height="14.95" rx="1.95" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M836.2 386.7 L851.8 386.7 M840.36 378.64 L840.36 382.54 M847.64 378.64 L847.64 382.54" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="872" y="452" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">روزهای آتی</text>
+<text x="872" y="498" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۱</text>
+<rect x="636" y="522" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="801.2" y="522" width="70.8" height="6" rx="3" fill="#2457a6"/>
+<circle cx="869" cy="525" r="5" fill="#2457a6"/>
+<text x="872" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#2457a6" text-anchor="start" direction="rtl">مشاهدهٔ روزهای آتی</text>
+<text x="640" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-sales" data-name="کارت فروش روز">
+<rect x="332" y="348" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="344" y="360" width="32" height="28" rx="8" fill="#e8f6ef"/>
+<text x="360" y="380" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">۰۷</text>
+<rect x="528" y="360" width="56" height="56" rx="16" fill="#0f7a4e"/>
+<g><rect x="549.5" y="379.55" width="13" height="16.900000000000002" rx="1.56" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M552.75 384.36 L559.25 384.36 M552.75 388 L559.25 388 M552.75 391.64 L557.3 391.64" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="584" y="452" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">فروش روز</text>
+<text x="584" y="498" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۱۷٬۶۷۰٬۰۰۰ ریال</text>
+<rect x="348" y="522" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="437.68" y="522" width="146.32" height="6" rx="3" fill="#0f7a4e"/>
+<circle cx="581" cy="525" r="5" fill="#0f7a4e"/>
+<text x="584" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#0f7a4e" text-anchor="start" direction="rtl">تفکیک محصولات</text>
+<text x="352" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-order" data-name="کارت سفارش روز">
+<rect x="44" y="348" width="268" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="56" y="360" width="32" height="28" rx="8" fill="#edf3fd"/>
+<text x="72" y="380" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">۰۸</text>
+<rect x="240" y="360" width="56" height="56" rx="16" fill="#2457a6"/>
+<g><path d="M268 379.94 L276.84 384.75 L276.84 391.9 L268 396.84 L259.16 391.9 L259.16 384.75 Z" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M259.16 384.75 L268 389.56 L276.84 384.75 M268 389.56 L268 396.84" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="296" y="452" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">سفارش روز</text>
+<text x="296" y="498" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۲۹۱ کیلوگرم</text>
+<rect x="60" y="522" width="236" height="6" rx="3" fill="#eef0f3"/>
+<rect x="182.72" y="522" width="113.28" height="6" rx="3" fill="#2457a6"/>
+<circle cx="293" cy="525" r="5" fill="#2457a6"/>
+<text x="296" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#2457a6" text-anchor="start" direction="rtl">تفکیک محصولات</text>
+<text x="64" y="554" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#2457a6" text-anchor="middle" direction="rtl">←</text>
+</g>
+</g>
+
+</g>
+</g>
+<g id="a3-orders-table" data-name="۳) کارتابل سفارش‌ها">
+<text x="1400" y="2098" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">۳) کارتابل سفارش‌ها</text>
+<rect x="-41" y="2111" width="1442" height="902" rx="20" fill="none" stroke="#d7dbe2"/>
+<g transform="translate(-40, 2112)">
+
+
+
+<rect x="0" y="0" width="1440" height="900" fill="#f4f5f7"/>
+<rect x="1200" y="0" width="240" height="900" fill="url(#railGrad)"/>
+<g id="rail-brand" data-name="نشان و نام برند">
+<circle cx="1320" cy="54" r="30" fill="#ffffff" opacity="0.14"/>
+<circle cx="1320" cy="54" r="26" fill="#ffffff"/>
+<text x="1320" y="65" font-family="Vazirmatn, Tahoma, sans-serif" font-size="30" font-weight="800" fill="#b40f23" text-anchor="middle" direction="rtl">ب</text>
+<text x="1320" y="106" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">بابل طیور</text>
+<text x="1320" y="126" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl" opacity="0.8">سامانهٔ یکپارچهٔ عملیات</text>
+</g>
+<g id="rail-datetime" data-name="ساعت و تاریخ شمسی">
+<rect x="1220" y="146" width="200" height="62" rx="14" fill="#ffffff" opacity="0.13"/>
+<text x="1406" y="172" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.85">سه‌شنبه</text>
+<text x="1406" y="196" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.85">۱۴۰۵/۰۹/۱۷</text>
+<text x="1234" y="186" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="end" direction="rtl">۰۸:۳۹</text>
+</g>
+<g id="rail-nav" data-name="منوی ناوبری">
+<text x="1406" y="220" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.65">فروش</text>
+<g id="nav-0" data-name="منو — داشبورد">
+<rect x="1212" y="232" width="216" height="38" rx="12" fill="#ffffff"/>
+<rect x="1404" y="239" width="24" height="24" rx="8" fill="#fdf2f3" opacity="1"/>
+<g><path d="M1411.1 250.3 L1411.1 255.34 L1420.9 255.34 L1420.9 250.3 Z" fill="none" stroke="#b40f23" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1410.4 250.3 L1412.15 246.66 L1419.85 246.66 L1421.6 250.3 Z" fill="none" stroke="#b40f23" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="257" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#b40f23" text-anchor="start" direction="rtl" opacity="1">داشبورد</text>
+</g>
+<g id="nav-1" data-name="منو — حضوری">
+<rect x="1404" y="283" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><circle cx="1416" cy="292.55" r="2.24" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 299.34 q0 -3.8500000000000005 4.2 -3.8500000000000005 q4.2 0 4.2 3.8500000000000005" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="301" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">حضوری</text>
+<text x="1424" y="301" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-2" data-name="منو — غیرحضوری">
+<rect x="1404" y="327" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1412.15 334.8 l3.5 0 0 3.5 -1.75 1.4000000000000001 q2.4499999999999997 4.2 5.95 5.95 l1.4000000000000001 -1.75 3.5 0 0 3.5 q-6.3 1.75 -12.950000000000001 -4.8999999999999995 q-6.3 -6.3 -4.8999999999999995 -11.200000000000001z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="345" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">غیرحضوری</text>
+<text x="1424" y="345" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-3" data-name="منو — فروشگاه">
+<rect x="1404" y="371" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1411.1 382.3 L1411.1 387.34 L1420.9 387.34 L1420.9 382.3 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1410.4 382.3 L1412.15 378.66 L1419.85 378.66 L1421.6 382.3 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="389" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">فروشگاه</text>
+<text x="1424" y="389" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-4" data-name="منو — تسویه">
+<rect x="1404" y="415" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1412.5" y="422.45" width="7" height="9.1" rx="0.84" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1414.25 425.04 L1417.75 425.04 M1414.25 427 L1417.75 427 M1414.25 428.96 L1416.7 428.96" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="433" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">تسویه</text>
+<text x="1424" y="433" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-5" data-name="منو — پخش">
+<rect x="1404" y="459" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1416 466.66 L1420.76 469.25 L1420.76 473.1 L1416 475.76 L1411.24 473.1 L1411.24 469.25 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.24 469.25 L1416 471.84 L1420.76 469.25 M1416 471.84 L1416 475.76" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="477" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">پخش</text>
+<text x="1424" y="477" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-6" data-name="منو — در جریان">
+<rect x="1404" y="503" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1411.8 513.25 L1419.85 513.25 M1417.54 511.15 L1419.85 513.25 L1417.54 515.35" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1420.2 517.45 L1412.15 517.45 M1414.46 515.35 L1412.15 517.45 L1414.46 519.55" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="521" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">در جریان</text>
+<text x="1424" y="521" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-7" data-name="منو — سفارش آتی">
+<rect x="1404" y="547" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1411.8" y="555.5" width="8.4" height="8.049999999999999" rx="1.05" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 558.3 L1420.2 558.3 M1414.04 553.96 L1414.04 556.06 M1417.96 553.96 L1417.96 556.06" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="565" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">سفارش آتی</text>
+<text x="1424" y="565" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-8" data-name="منو — سوابق">
+<rect x="1404" y="591" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1411.8" y="599.5" width="8.4" height="8.049999999999999" rx="1.05" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 602.3 L1420.2 602.3 M1414.04 597.96 L1414.04 600.06 M1417.96 597.96 L1417.96 600.06" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="609" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">سوابق</text>
+<text x="1424" y="609" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-9" data-name="منو — مشتریان">
+<rect x="1404" y="635" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><circle cx="1416" cy="644.55" r="2.24" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.8 651.34 q0 -3.8500000000000005 4.2 -3.8500000000000005 q4.2 0 4.2 3.8500000000000005" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="653" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">مشتریان</text>
+<text x="1424" y="653" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-10" data-name="منو — محصولات">
+<rect x="1404" y="679" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><path d="M1416 686.66 L1420.76 689.25 L1420.76 693.1 L1416 695.76 L1411.24 693.1 L1411.24 689.25 Z" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1411.24 689.25 L1416 691.84 L1420.76 689.25 M1416 691.84 L1416 695.76" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="697" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">محصولات</text>
+<text x="1424" y="697" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+<g id="nav-11" data-name="منو — گزارش">
+<rect x="1404" y="723" width="24" height="24" rx="8" fill="#ffffff" opacity="0.14"/>
+<g><rect x="1412.5" y="730.45" width="7" height="9.1" rx="0.84" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M1414.25 733.04 L1417.75 733.04 M1414.25 735 L1417.75 735 M1414.25 736.96 L1416.7 736.96" fill="none" stroke="#ffffff" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1392" y="741" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="start" direction="rtl" opacity="0.92">گزارش</text>
+<text x="1424" y="741" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl"></text>
+</g>
+</g>
+<g id="rail-art" data-name="بافت تزئینی">
+<circle cx="1308" cy="860" r="120" fill="#fff" opacity="0.05"/>
+<circle cx="1308" cy="860" r="78" fill="#fff" opacity="0.05"/>
+</g>
+<g id="header" data-name="سرصفحه">
+<rect x="0" y="0" width="1200" height="72" fill="#ffffff"/>
+<rect x="0" y="71" width="1200" height="1" fill="#e6e8ec"/>
+<rect x="1196" y="16" width="4" height="40" rx="2" fill="#b40f23"/>
+<text x="1176" y="40" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">سفارش‌های ثبت‌شده</text>
+<text x="1176" y="60" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">کارتابل فروش • پیگیری سفارش‌های فروشگاه‌ها</text>
+<g id="header-actions" data-name="ابزارهای سرصفحه">
+<rect x="22" y="18" width="96" height="36" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="88" y="41" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">خروج</text>
+<circle cx="148" cy="36" r="18" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><rect x="143.05" y="35.55" width="9.9" height="7.2" rx="1.6199999999999999" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M145.12 35.55 L145.12 32.22 q2.88 -3.78 5.76 0 L150.88 35.55" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="192" cy="36" r="18" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><path d="M187.05 38.25 q1.8 -1.8 1.8 -4.05 q0 -5.3999999999999995 3.15 -5.3999999999999995 q3.15 0 3.15 5.3999999999999995 q0 2.25 1.8 4.05z" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M190.38 40.5 q1.6199999999999999 2.25 3.2399999999999998 0" fill="none" stroke="#343c48" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="203" cy="22" r="9" fill="#b40f23"/>
+<text x="203" y="26" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">۱</text>
+</g>
+</g>
+<g id="toolbar" data-name="نوار ابزار و جست‌وجو">
+<rect x="24" y="104" width="1152" height="60" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="824" y="120" width="336" height="40" rx="12" fill="#eef0f3"/>
+<text x="1144" y="145" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">جست‌وجوی مشتری، شمارهٔ سفارش…</text>
+<rect x="658" y="120" width="150" height="40" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="792" y="145" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">همهٔ وضعیت‌ها</text>
+<rect x="492" y="120" width="150" height="40" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="626" y="145" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">همهٔ انواع</text>
+<rect x="40" y="120" width="132" height="40" rx="12" fill="#b40f23"/>
+<text x="106" y="145" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle" direction="rtl">خروجی اکسل</text>
+</g>
+<g id="table-head" data-name="سرستون جدول">
+<rect x="24" y="268" width="1152" height="44" rx="12" fill="#f9fafb" stroke="#e6e8ec" stroke-width="1"/>
+<text x="1164" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">شماره</text>
+<text x="1026" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">مشتری</text>
+<text x="836" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">نوع</text>
+<text x="696" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">مبلغ (ریال)</text>
+<text x="476" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="start" direction="rtl">وضعیت</text>
+<text x="48" y="296" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#343c48" text-anchor="end" direction="rtl">عملیات</text>
+</g>
+<g id="table-body" data-name="سطرهای جدول">
+<g id="row-۱۰۲۴" data-name="سطر سفارش ۱۰۲۴">
+<rect x="24" y="312" width="1152" height="56" fill="#ffffff"/>
+<rect x="24" y="367" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۴</text>
+<text x="1026" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه امید</text>
+<text x="836" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">حضوری</text>
+<text x="696" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۷٬۶۷۰٬۰۰۰</text>
+<g id="pill-در جریان" data-name="پیل وضعیت — در جریان">
+<rect x="396.8" y="328" width="75.2" height="24" rx="12" fill="#edf3fd"/>
+<text x="460" y="344.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#2457a6" text-anchor="start" direction="rtl">در جریان</text>
+</g>
+<rect x="40" y="328" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="row-۱۰۲۳" data-name="سطر سفارش ۱۰۲۳">
+<rect x="24" y="368" width="1152" height="56" fill="#f9fafb"/>
+<rect x="24" y="423" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="402" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۳</text>
+<text x="1026" y="402" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه نور</text>
+<text x="836" y="402" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">غیرحضوری</text>
+<text x="696" y="402" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۹٬۲۴۰٬۰۰۰</text>
+<g id="pill-در انتظار" data-name="پیل وضعیت — در انتظار">
+<rect x="390.4" y="384" width="81.6" height="24" rx="12" fill="#fff4dc"/>
+<text x="460" y="400.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#975f00" text-anchor="start" direction="rtl">در انتظار</text>
+</g>
+<rect x="40" y="384" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="402" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="row-۱۰۲۲" data-name="سطر سفارش ۱۰۲۲">
+<rect x="24" y="424" width="1152" height="56" fill="#ffffff"/>
+<rect x="24" y="479" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="458" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۲</text>
+<text x="1026" y="458" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">پخش مرکزی</text>
+<text x="836" y="458" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">غلط‌گیر</text>
+<text x="696" y="458" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۴٬۵۰۰٬۰۰۰</text>
+<g id="pill-تحویل شد" data-name="پیل وضعیت — تحویل شد">
+<rect x="396.8" y="440" width="75.2" height="24" rx="12" fill="#e8f6ef"/>
+<text x="460" y="456.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#0f7a4e" text-anchor="start" direction="rtl">تحویل شد</text>
+</g>
+<rect x="40" y="440" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="458" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="row-۱۰۲۱" data-name="سطر سفارش ۱۰۲۱">
+<rect x="24" y="480" width="1152" height="56" fill="#f9fafb"/>
+<rect x="24" y="535" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="514" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۱</text>
+<text x="1026" y="514" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه آفتاب</text>
+<text x="836" y="514" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">حضوری</text>
+<text x="696" y="514" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۲٬۳۰۰٬۰۰۰</text>
+<g id="pill-ارجاع‌شده" data-name="پیل وضعیت — ارجاع‌شده">
+<rect x="390.4" y="496" width="81.6" height="24" rx="12" fill="#f3eefc"/>
+<text x="460" y="512.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#6b3fbf" text-anchor="start" direction="rtl">ارجاع‌شده</text>
+</g>
+<rect x="40" y="496" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="514" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="row-۱۰۲۰" data-name="سطر سفارش ۱۰۲۰">
+<rect x="24" y="536" width="1152" height="56" fill="#ffffff"/>
+<rect x="24" y="591" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="570" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۰</text>
+<text x="1026" y="570" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه پارس</text>
+<text x="836" y="570" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">غیرحضوری</text>
+<text x="696" y="570" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۸٬۹۰۰٬۰۰۰</text>
+<g id="pill-لغو شد" data-name="پیل وضعیت — لغو شد">
+<rect x="408" y="552" width="64" height="24" rx="12" fill="#fdeef0"/>
+<text x="460" y="568.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#b4232d" text-anchor="start" direction="rtl">لغو شد</text>
+</g>
+<rect x="40" y="552" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="570" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="row-۱۰۱۹" data-name="سطر سفارش ۱۰۱۹">
+<rect x="24" y="592" width="1152" height="56" fill="#f9fafb"/>
+<rect x="24" y="647" width="1152" height="1" fill="#e6e8ec"/>
+<text x="1164" y="626" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۱۹</text>
+<text x="1026" y="626" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه امید</text>
+<text x="836" y="626" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">حضوری</text>
+<text x="696" y="626" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۵٬۲۵۰٬۰۰۰</text>
+<g id="pill-تحویل شد" data-name="پیل وضعیت — تحویل شد">
+<rect x="396.8" y="608" width="75.2" height="24" rx="12" fill="#e8f6ef"/>
+<text x="460" y="624.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#0f7a4e" text-anchor="start" direction="rtl">تحویل شد</text>
+</g>
+<rect x="40" y="608" width="64" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="72" y="626" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+</g>
+<g id="table-footer" data-name="پانویس جدول">
+<rect x="24" y="664" width="1152" height="44" rx="12" fill="#f9fafb" stroke="#e6e8ec" stroke-width="1"/>
+<text x="1164" y="692" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">۶ سفارش • جمع مبلغ: ۶۸٬۸۶۰٬۰۰۰ ریال</text>
+</g>
+
+</g>
+</g>
+<g id="a4-mobile-dashboard" data-name="۴) نمای موبایل">
+<text x="1400" y="3094" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">۴) نمای موبایل</text>
+<rect x="524" y="3107" width="392" height="846" rx="20" fill="none" stroke="#d7dbe2"/>
+<g transform="translate(525, 3108)">
+
+
+
+<rect x="0" y="0" width="390" height="844" fill="#f4f5f7"/>
+<g id="mobile-header" data-name="سرصفحهٔ موبایل">
+<rect x="0" y="0" width="390" height="64" fill="#ffffff"/>
+<rect x="0" y="63" width="390" height="1" fill="#e6e8ec"/>
+<rect x="334" y="14" width="40" height="40" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<g><path d="M348 30 L360 30 M348 34 L360 34 M348 38 L360 38" fill="none" stroke="#343c48" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="314" y="33" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">داشبورد فروش</text>
+<text x="314" y="51" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">کارشناس فروش</text>
+<circle cx="54" cy="34" r="20" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><path d="M48.5 36.5 q2 -2 2 -4.5 q0 -6 3.5 -6 q3.5 0 3.5 6 q0 2.5 2 4.5z" fill="none" stroke="#343c48" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/><path d="M52.2 39 q1.7999999999999998 2.5 3.5999999999999996 0" fill="none" stroke="#343c48" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="65" cy="20" r="9" fill="#b40f23"/>
+<text x="65" y="24" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">۱</text>
+<circle cx="102" cy="34" r="20" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<g><rect x="96.5" y="33.5" width="11" height="8" rx="1.7999999999999998" fill="none" stroke="#343c48" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.8 33.5 L98.8 29.8 q3.2 -4.2 6.4 0 L105.2 33.5" fill="none" stroke="#343c48" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="mobile-cards" data-name="کارت‌های موبایل">
+<g id="card-m-onsite" data-name="کارت ورودی حضوری">
+<rect x="12" y="84" width="366" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="24" y="96" width="32" height="28" rx="8" fill="#fdf2f3"/>
+<text x="40" y="116" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">۰۱</text>
+<rect x="306" y="96" width="56" height="56" rx="16" fill="#b40f23"/>
+<g><circle cx="334" cy="118.15" r="4.68" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M325.94 132.06 q0 -6.5 8.06 -6.5 q8.06 0 8.06 6.5" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="188" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">ورودی حضوری</text>
+<text x="362" y="234" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۰</text>
+<rect x="28" y="258" width="334" height="6" rx="3" fill="#eef0f3"/>
+<rect x="301.88" y="258" width="60.12" height="6" rx="3" fill="#b40f23"/>
+<circle cx="359" cy="261" r="5" fill="#b40f23"/>
+<text x="362" y="290" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#b40f23" text-anchor="start" direction="rtl">مشاهدهٔ ورودی حضوری</text>
+<text x="32" y="290" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-m-progress" data-name="کارت در جریان">
+<rect x="12" y="324" width="366" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="24" y="336" width="32" height="28" rx="8" fill="#fff4dc"/>
+<text x="40" y="356" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#975f00" text-anchor="middle" direction="rtl">۰۳</text>
+<rect x="306" y="336" width="56" height="56" rx="16" fill="#975f00"/>
+<g><path d="M326.2 360.75 L341.15 360.75 M336.86 356.85 L341.15 360.75 L336.86 364.65" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M341.8 368.55 L326.85 368.55 M331.14 364.65 L326.85 368.55 L331.14 372.45" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="428" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">در جریان</text>
+<text x="362" y="474" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۲</text>
+<rect x="28" y="498" width="334" height="6" rx="3" fill="#eef0f3"/>
+<rect x="178.3" y="498" width="183.7" height="6" rx="3" fill="#975f00"/>
+<circle cx="359" cy="501" r="5" fill="#975f00"/>
+<text x="362" y="530" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#975f00" text-anchor="start" direction="rtl">مشاهدهٔ در جریان</text>
+<text x="32" y="530" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#975f00" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="card-m-sales" data-name="کارت فروش روز">
+<rect x="12" y="564" width="366" height="224" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="24" y="576" width="32" height="28" rx="8" fill="#e8f6ef"/>
+<text x="40" y="596" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">۰۷</text>
+<rect x="306" y="576" width="56" height="56" rx="16" fill="#0f7a4e"/>
+<g><rect x="327.5" y="595.55" width="13" height="16.900000000000002" rx="1.56" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M330.75 600.36 L337.25 600.36 M330.75 604 L337.25 604 M330.75 607.64 L335.3 607.64" fill="none" stroke="#fff" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="668" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">فروش روز</text>
+<text x="362" y="714" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">۱۷٬۶۷۰٬۰۰۰ ریال</text>
+<rect x="28" y="738" width="334" height="6" rx="3" fill="#eef0f3"/>
+<rect x="154.92" y="738" width="207.08" height="6" rx="3" fill="#0f7a4e"/>
+<circle cx="359" cy="741" r="5" fill="#0f7a4e"/>
+<text x="362" y="770" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#0f7a4e" text-anchor="start" direction="rtl">تفکیک محصولات</text>
+<text x="32" y="770" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="700" fill="#0f7a4e" text-anchor="middle" direction="rtl">←</text>
+</g>
+</g>
+
+</g>
+</g>
+<g id="a5-components" data-name="۵) کتابخانهٔ کامپوننت">
+<text x="1400" y="4034" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#343c48" text-anchor="start" direction="rtl">۵) کتابخانهٔ کامپوننت</text>
+<rect x="-41" y="4047" width="1442" height="1122" rx="20" fill="none" stroke="#d7dbe2"/>
+<g transform="translate(-40, 4048)">
+
+
+
+<rect x="0" y="0" width="1440" height="1120" fill="#f4f5f7"/>
+<g id="title" data-name="عنوان">
+<text x="1392" y="72" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">کتابخانهٔ کامپوننت — بابل طیور ۱.۱.۳۵</text>
+<text x="1392" y="100" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">دکمه‌ها، فیلدها، پیل‌های وضعیت، نشان‌ها، سطر جدول، حالت خالی و اعلان</text>
+</g>
+<g id="section-دکمه‌ها" data-name="بخش دکمه‌ها">
+<rect x="24" y="160" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="148" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">دکمه‌ها</text>
+</g>
+<g id="btn-0" data-name="دکمه — ثبت سفارش">
+<rect x="1226" y="182" width="150" height="46" rx="12" fill="#b40f23"/>
+<text x="1301" y="211" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="600" fill="#fff" text-anchor="middle" direction="rtl">ثبت سفارش</text>
+</g>
+<g id="btn-1" data-name="دکمه — انصراف">
+<rect x="1060" y="182" width="150" height="46" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="1135" y="211" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="600" fill="#343c48" text-anchor="middle" direction="rtl">انصراف</text>
+</g>
+<g id="btn-2" data-name="دکمه — لغو سفارش">
+<rect x="894" y="182" width="150" height="46" rx="12" fill="#fdeef0" stroke="#f6cdd3" stroke-width="1"/>
+<text x="969" y="211" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="600" fill="#b4232d" text-anchor="middle" direction="rtl">لغو سفارش</text>
+</g>
+<g id="btn-3" data-name="دکمه — در حال ذخیره…">
+<rect x="728" y="182" width="150" height="46" rx="12" fill="#eef0f3"/>
+<text x="803" y="211" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13.5" font-weight="600" fill="#9aa1ac" text-anchor="middle" direction="rtl">در حال ذخیره…</text>
+</g>
+<g id="section-فیلدهای ورودی" data-name="بخش فیلدهای ورودی">
+<rect x="24" y="300" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="288" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">فیلدهای ورودی</text>
+</g>
+<g id="field-0" data-name="فیلد — نام فروشگاه">
+<text x="1368" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#69717e" text-anchor="start" direction="rtl">نام فروشگاه</text>
+<rect x="1068" y="356" width="300" height="48" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="1352" y="386" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl">فروشگاه امید</text>
+</g>
+<g id="field-1" data-name="فیلد — مبلغ (ریال)">
+<text x="1044" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#69717e" text-anchor="start" direction="rtl">مبلغ (ریال)</text>
+<rect x="744" y="356" width="300" height="48" rx="12" fill="#ffffff" stroke="#47536b" stroke-width="2"/>
+<text x="1028" y="386" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl">۱۷٬۶۷۰٬۰۰۰</text>
+<text x="1044" y="424" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">حالت فوکوس — حلقهٔ خاکستری‌آبی</text>
+</g>
+<g id="field-2" data-name="فیلد — شمارهٔ پلاک">
+<text x="720" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#69717e" text-anchor="start" direction="rtl">شمارهٔ پلاک</text>
+<rect x="420" y="356" width="300" height="48" rx="12" fill="#ffffff" stroke="#b4232d" stroke-width="1"/>
+<text x="704" y="386" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#171b22" text-anchor="start" direction="rtl">۱۲ ب ۳۴۵</text>
+<text x="720" y="424" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#b4232d" text-anchor="start" direction="rtl">حالت خطا</text>
+</g>
+<g id="field-3" data-name="فیلد — نام مشتری">
+<text x="396" y="346" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#69717e" text-anchor="start" direction="rtl">نام مشتری</text>
+<rect x="96" y="356" width="300" height="48" rx="12" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="380" y="386" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">غیرفعال</text>
+</g>
+<g id="section-پیل‌های وضعیت" data-name="بخش پیل‌های وضعیت">
+<rect x="24" y="480" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="468" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">پیل‌های وضعیت</text>
+</g>
+<g id="pill-lib-تحویل شد" data-name="پیل — تحویل شد">
+<rect x="1294" y="500" width="84" height="26" rx="13" fill="#e8f6ef"/>
+<text x="1336" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#0f7a4e" text-anchor="middle" direction="rtl">تحویل شد</text>
+</g>
+<g id="pill-lib-در جریان" data-name="پیل — در جریان">
+<rect x="1196" y="500" width="84" height="26" rx="13" fill="#edf3fd"/>
+<text x="1238" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#2457a6" text-anchor="middle" direction="rtl">در جریان</text>
+</g>
+<g id="pill-lib-در انتظار" data-name="پیل — در انتظار">
+<rect x="1091" y="500" width="91" height="26" rx="13" fill="#fff4dc"/>
+<text x="1136.5" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#975f00" text-anchor="middle" direction="rtl">در انتظار</text>
+</g>
+<g id="pill-lib-ارجاع‌شده" data-name="پیل — ارجاع‌شده">
+<rect x="986" y="500" width="91" height="26" rx="13" fill="#f3eefc"/>
+<text x="1031.5" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#6b3fbf" text-anchor="middle" direction="rtl">ارجاع‌شده</text>
+</g>
+<g id="pill-lib-لغو شد" data-name="پیل — لغو شد">
+<rect x="902" y="500" width="70" height="26" rx="13" fill="#fdeef0"/>
+<text x="937" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#b4232d" text-anchor="middle" direction="rtl">لغو شد</text>
+</g>
+<g id="pill-lib-پیش‌نویس" data-name="پیل — پیش‌نویس">
+<rect x="804" y="500" width="84" height="26" rx="13" fill="#eef0f3"/>
+<text x="846" y="518" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#69717e" text-anchor="middle" direction="rtl">پیش‌نویس</text>
+</g>
+<g id="section-نشان و شمارنده" data-name="بخش نشان و شمارنده">
+<rect x="24" y="590" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="578" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">نشان و شمارنده</text>
+</g>
+<g id="badges" data-name="نشان‌ها">
+<rect x="1360" y="610" width="32" height="28" rx="8" fill="#fdf2f3"/>
+<text x="1376" y="630" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">۰۱</text>
+<circle cx="1312" cy="624" r="11" fill="#b40f23"/>
+<text x="1312" y="628" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">۳</text>
+<rect x="1192" y="610" width="96" height="28" rx="14" fill="#e8f6ef"/>
+<text x="1240" y="629" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#0f7a4e" text-anchor="middle" direction="rtl">۰ فعال</text>
+</g>
+<g id="section-سطر جدول و کارت" data-name="بخش سطر جدول و کارت">
+<rect x="24" y="700" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="688" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">سطر جدول و کارت</text>
+</g>
+<g id="sample-row" data-name="سطر نمونهٔ جدول">
+<rect x="44" y="726" width="1348" height="56" rx="12" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<text x="1332" y="760" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۰۲۴</text>
+<text x="1192" y="760" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#343c48" text-anchor="start" direction="rtl">فروشگاه امید</text>
+<text x="1032" y="760" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">حضوری</text>
+<text x="872" y="760" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">۱۷٬۶۷۰٬۰۰۰</text>
+<g id="pill-در جریان" data-name="پیل وضعیت — در جریان">
+<rect x="616.8" y="741" width="75.2" height="24" rx="12" fill="#edf3fd"/>
+<text x="680" y="757.5" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="600" fill="#2457a6" text-anchor="start" direction="rtl">در جریان</text>
+</g>
+<rect x="76" y="741" width="72" height="26" rx="8" fill="#ffffff" stroke="#d7dbe2" stroke-width="1"/>
+<text x="112" y="759" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#343c48" text-anchor="middle" direction="rtl">جزئیات</text>
+</g>
+<g id="section-حالت خالی و اعلان" data-name="بخش حالت خالی و اعلان">
+<rect x="24" y="830" width="1392" height="1" fill="#e6e8ec"/>
+<text x="1392" y="818" font-family="Vazirmatn, Tahoma, sans-serif" font-size="17" font-weight="700" fill="#171b22" text-anchor="start" direction="rtl">حالت خالی و اعلان</text>
+</g>
+<g id="empty-state" data-name="حالت خالی پنل">
+<rect x="44" y="856" width="620" height="176" rx="16" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<circle cx="354" cy="912" r="26" fill="#eef0f3"/>
+<g><rect x="347.5" y="903.55" width="13" height="16.900000000000002" rx="1.56" fill="none" stroke="#69717e" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/><path d="M350.75 908.36 L357.25 908.36 M350.75 912 L357.25 912 M350.75 915.64 L355.3 915.64" fill="none" stroke="#69717e" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="354" y="966" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#171b22" text-anchor="middle" direction="rtl">یک سفارش را از فهرست انتخاب کنید</text>
+<text x="354" y="992" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#69717e" text-anchor="middle" direction="rtl">جزئیات سفارش، اقلام و روند تحویل این‌جا نمایش داده می‌شود.</text>
+</g>
+<g id="notification-item" data-name="آیتم اعلان">
+<rect x="700" y="856" width="692" height="84" rx="14" fill="#ffffff" stroke="#e6e8ec" stroke-width="1"/>
+<rect x="724" y="872" width="52" height="52" rx="14" fill="#fff4dc"/>
+<text x="750" y="906" font-family="Vazirmatn, Tahoma, sans-serif" font-size="22" font-weight="700" fill="#975f00" text-anchor="middle" direction="rtl">!</text>
+<circle cx="750" cy="894" r="0" fill="#fff4dc"/>
+<text x="1344" y="890" font-family="Vazirmatn, Tahoma, sans-serif" font-size="14" font-weight="600" fill="#171b22" text-anchor="start" direction="rtl">سفارش جدید فروشگاه نور</text>
+<text x="1344" y="912" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">۱۰ دقیقه پیش • کارتابل فروش</text>
+<text x="1344" y="934" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="600" fill="#b40f23" text-anchor="start" direction="rtl">مشاهدهٔ سفارش ←</text>
+</g>
+<g id="tokens-note" data-name="یادداشت قاعده‌ها">
+<rect x="44" y="1048" width="1352" height="44" rx="12" fill="#f9fafb" stroke="#d7dbe2" stroke-width="1"/>
+<text x="1376" y="1076" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="400" fill="#69717e" text-anchor="start" direction="rtl">قاعده‌ها: RTL کامل • بدون سرریز افقی • هدف لمسی ۴۴px (موبایل) و ۴۰px (تبلت) • ارقام فارسی • کنتراست حداقل ۴٫۵:۱</text>
+</g>
+
+</g>
+</g>
+</svg>

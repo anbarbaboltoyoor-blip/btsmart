@@ -1,0 +1,20 @@
+{
+  "name": "baboltoyoor-smart-system",
+  "version": "1.1.35",
+  "private": true,
+  "description": "سامانه عملیات بابل طیور - نگهبانی، فروش، فروشگاه، انبار، تسویه و خروج",
+  "main": "server.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --require ./tests/helpers/install-catalog-fixture.js --test",
+    "build:ui": "node scripts/build-ui.js",
+    "check:ui": "node scripts/build-ui.js --check",
+    "version:sync": "node scripts/version.js",
+    "version:check": "node scripts/version.js --check"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,530 @@
+/* ============================================================================
+   bt-table — سیستم جدول مشترک کارتابل‌ها
+   نسخهٔ پایه: ۱.۱.۱۰ (شاخهٔ arena/8913e7e8)
+   آخرین لایهٔ استایل‌ها؛ بعد از responsive.css بارگذاری می‌شود.
+
+   قرارداد (برای همهٔ بخش‌ها یکسان است):
+   <div class="bt-table-wrap">
+     <table class="bt-table <کلاس-اختصاصی>">
+       <thead><tr><th scope="col">…</th></tr></thead>
+       <tbody>
+         <tr data-order="…">
+           <td data-label="برچسب ستون">
+             <span class="bt-cell-main">مقدار اصلی</span>
+             <span class="bt-cell-sub">مشخصات زیرین</span>
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+
+   - ستون‌ها در دسکتاپ با table-layout:fixed و عرض درصدی تعیین می‌شوند.
+   - در عرض ≤۹۰۰px هر ردیف به کارت عمودی تبدیل می‌شود و برچسب ستون از
+     data-label با ::before ساخته می‌شود (بدون تغییر در HTML).
+   - ارتفاع ردیف واحدها ۵۲px، هدر چسبان ۳۶px، دکمهٔ عملیات btn-sm.
+   ========================================================================== */
+
+.bt-table-wrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:#fff}
+.bt-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:12.5px}
+.bt-caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.bt-table thead th{height:36px;padding:0 12px;background:#f6f7f9;border-bottom:1px solid var(--line);color:#5b6470;font-size:11px;font-weight:900;text-align:right;white-space:nowrap;vertical-align:middle}
+.bt-table tbody tr{height:52px}
+.bt-table tbody tr+tr td{border-top:1px solid #eef0f3}
+.bt-table tbody tr:hover td{background:#fffafb}
+.bt-table td{padding:6px 12px;vertical-align:middle;min-width:0;text-align:right}
+
+.bt-cell-main{display:block;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.6}
+.bt-cell-sub{display:block;margin-top:1px;color:var(--muted);font-size:10.5px;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bt-cell-sub .badge,.bt-cell-sub .status-badge{font-size:9.5px;padding:1px 6px;vertical-align:middle}
+
+.bt-table th.bt-col-actions,.bt-table td.bt-col-actions{width:18%;text-align:center}
+.bt-table td.bt-col-actions .btn{white-space:nowrap}
+
+/* جدول سفارش‌های ورودی و آماده‌سازی عرض کادر را پر می‌کند؛ ستون‌ها با محتوا تنظیم می‌شوند. */
+.wh-orders-table{table-layout:auto;width:100%;max-width:100%}
+.wh-orders-table th,.wh-orders-table td{width:1%;white-space:nowrap}
+.wh-orders-table th.bt-col-actions,.wh-orders-table td.bt-col-actions{width:1%}
+.wh-orders-table th:nth-child(2),.wh-orders-table td:nth-child(2){width:1%;max-width:320px}
+.wh-orders-table td:nth-child(2) .bt-cell-main{overflow:hidden;text-overflow:ellipsis}
+
+/* جدول سوابق انبار نیز عرض کادر خود را پر می‌کند. */
+.whh-orders-table{table-layout:auto;width:100%;max-width:100%}
+.whh-orders-table th,.whh-orders-table td{width:1%;white-space:nowrap}
+.whh-orders-table th:nth-child(3),.whh-orders-table td:nth-child(3){width:auto;max-width:320px}
+.whh-orders-table td:nth-child(3) .bt-cell-main{overflow:hidden;text-overflow:ellipsis}
+.whh-orders-table th.bt-col-actions,.whh-orders-table td.bt-col-actions{width:1%}
+.whh-orders-table tbody tr[data-order]{height:48px}
+.whh-orders-table td small{font-size:10px;color:var(--muted)}
+
+/* ردیف بازشوندهٔ اقلام در جدول‌ها (سوابق انبار و…) */
+.bt-expand-row[hidden]{display:none}
+.bt-expand-row>td{padding:0;border-top:0;background:#fafbfc}
+.bt-expand-row .whh-details{padding:8px 10px;border:0;border-radius:0;background:transparent}
+
+/* چند دکمه در ستون عملیات */
+.bt-actions{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:nowrap}
+.bt-cell-note{display:inline-block;color:var(--muted);font-size:10.5px;white-space:nowrap}
+
+/* -------- ≤۹۰۰px: هر ردیف یک کارت با برچسب ستون -------- */
+@media (max-width:900px){
+  .bt-table-wrap{border:0;border-radius:0;background:transparent;overflow:visible}
+  .bt-table,.bt-table tbody,.bt-table tr,.bt-table td{display:block;width:auto}
+  .bt-table thead{display:none}
+  .bt-table tbody tr{height:auto;margin:0 0 8px;padding:6px 4px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 4px 14px rgba(28,34,42,.04)}
+  .bt-table tbody tr+tr td{border-top:0}
+  .bt-table tbody tr:hover td{background:transparent}
+  .bt-table td{display:flex;align-items:center;justify-content:space-between;gap:10px;width:auto !important;padding:4px 10px;text-align:right}
+  .bt-table td::before{content:attr(data-label);flex:0 0 auto;color:#6b7280;font-size:10.5px;font-weight:900}
+  .bt-cell-main,.bt-cell-sub{text-align:left;white-space:normal;overflow:visible;text-overflow:clip}
+  .bt-table td.bt-col-actions{width:auto;padding-top:6px;justify-content:flex-start}
+  .bt-table td.bt-col-actions::before{display:none}
+  .bt-actions{width:100%;flex-wrap:wrap;justify-content:stretch}
+  .bt-actions .btn{flex:1 1 auto;min-width:140px}
+}
+
+/* ============================================================================
+   نوار مشخصات صفحهٔ «جزئیات سفارش» — همهٔ اطلاعات در یک خط افقی، ارتفاع کم
+   ========================================================================== */
+#modal .order-details-modal.v21-detail-modal .order-detail-head{align-items:center;padding-bottom:8px;gap:12px}
+#modal .order-details-modal.v21-detail-modal .order-detail-head h2{margin:0 0 2px;font-size:19px;line-height:1.5}
+#modal .order-details-modal.v21-detail-modal .order-detail-head p{font-size:11.5px;line-height:1.6}
+#modal .order-details-modal.v21-detail-modal .order-detail-head .eyebrow{display:none}
+#modal .order-details-modal.v21-detail-modal .detail-status-stack{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}
+#modal .order-details-modal.v21-detail-modal .detail-status-stack>*{white-space:nowrap}
+
+#modal .order-details-modal.v21-detail-modal .detail-grid.detail-grid-6{
+  display:flex;flex-wrap:nowrap;gap:0;margin-top:8px;overflow-x:auto;overflow-y:hidden;
+  border:1px solid var(--line);border-radius:10px;background:#fafbfc;scrollbar-width:thin;
+  grid-template-columns:none;grid-auto-rows:auto}
+#modal .order-details-modal.v21-detail-modal .detail-grid.detail-grid-6>div{
+  flex:1 0 auto;min-width:108px;min-height:40px !important;height:auto;padding:3px 10px;
+  display:flex;flex-direction:column;justify-content:center;gap:0;
+  border:0;border-inline-end:1px solid var(--line);border-radius:0;background:transparent;
+  box-sizing:border-box}
+#modal .order-details-modal.v21-detail-modal .detail-grid.detail-grid-6>div:last-child{border-inline-end:0}
+#modal .order-details-modal.v21-detail-modal .detail-grid span{font-size:9.5px;line-height:1.5;white-space:nowrap}
+#modal .order-details-modal.v21-detail-modal .detail-grid b{margin:0;font-size:11.5px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#modal .order-details-modal.v21-detail-modal .detail-grid .detail-order-customer{display:block;max-width:190px;font-size:11px;line-height:1.5;white-space:normal;overflow-wrap:anywhere;color:inherit}
+
+@media (max-width:760px){
+  #modal .order-details-modal.v21-detail-modal .order-detail-head{flex-direction:row;align-items:flex-start}
+  #modal .order-details-modal.v21-detail-modal .detail-grid.detail-grid-6>div{min-width:96px}
+}
+
+/* ============================================================================
+   صف تسویه — جدول واقعی (درخواست کارفرما: «آن هم جدول شود»)
+   اعلان‌های قفل‌شدهٔ compatibility.css (width/height/overflow/text-overflow
+   روی stl-queue-*) دست‌نخورده‌اند؛ این جدول از آن‌ها استفاده نمی‌کند.
+   چیدمان: ستون نام مشتری به اندازهٔ متن، بقیه ستون‌ها auto.
+   ========================================================================== */
+#appView #content .stl-layout-table{display:flex;flex-direction:column;align-items:stretch;gap:16px}
+#appView #content .stl-layout-table .stl-main{width:100%;min-width:0}
+#appView #content .stl-queue-panel-table{width:100%;max-width:100%}
+#appView #content .stl-queue-table{width:100%}
+#appView #content .stl-queue-table tbody tr{cursor:pointer}
+#appView #content .stl-queue-table tbody tr:hover{background:var(--brand-50,#f0f7ff)}
+#appView #content .stl-queue-table tbody tr.active{background:var(--brand-100,#e0efff)}
+#appView #content .stl-queue-table .bt-cell-main{font-weight:600}
+
+/* ============================================================================
+   صف حضوری فروش — جدول (جایگزین کارت sd-queue-row)
+   ========================================================================== */
+#appView #content .sd-queue-table{width:100%}
+#appView #content .sd-queue-table .bt-cell-main{font-weight:600}
+#appView #content .sd-queue-table .bt-cell-sub{color:var(--muted);font-size:12px}
+
+/* ============================================================================
+   کارتابل فروشگاه — جدول (جایگزین کارت sd-store-card-v42)
+   ========================================================================== */
+#appView #content .sd-store-table{width:100%}
+#appView #content .sd-store-table .bt-cell-main{font-weight:600}
+#appView #content .sd-store-table .bt-cell-sub{color:var(--muted);font-size:12px}
+#appView #content .sd-store-table .bt-cell-notes{margin-top:6px;display:flex;flex-direction:column;gap:4px;min-width:0;max-width:100%}
+#appView #content .sd-store-table .store-receipt-summary{display:flex;flex-wrap:wrap;min-width:0;max-width:100%;white-space:normal}
+#appView[data-cartable-page="sales"] #content .sales-store-subpanel-v43[data-store-section="history"] .sd-store-table .store-receipt-summary .badge{max-width:100%;white-space:normal!important;overflow-wrap:anywhere}
+#appView #content .sd-store-table .bt-col-actions .btn{margin:2px}
+@media (max-width:900px){
+  #appView #content .sd-store-table td.bt-col-actions{flex-wrap:wrap}
+  #appView #content .sd-store-table td[data-label="فروشگاه"]{flex-wrap:wrap}
+}
+
+/* فهرست‌های فروش: داده‌های بلند و عملیات در محدودهٔ سلول می‌مانند. */
+#appView #content .sd-flow-table .bt-flow-notes{display:flex;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}
+#appView #content .sd-flow-table .bt-flow-notes > *{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#appView #content :is(.sd-flow-table,.phone-queue-table) td{overflow-wrap:anywhere}
+#appView #content :is(.sd-flow-table,.phone-queue-table) td.bt-col-actions{width:23%}
+@media (max-width:900px){
+  #appView #content :is(.sd-flow-table,.phone-queue-table) .bt-cell-main{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  #appView #content :is(.sd-flow-table,.phone-queue-table) td.bt-col-actions{width:auto}
+}
+
+/* سند تحویل و محمولهٔ فروشگاه داخل مودال، بدون حداقل عرض قدیمی. */
+#modal .bt-table.store-shipment-table{min-width:0;width:100%;table-layout:fixed}
+#modal .bt-table.store-shipment-table td{min-width:0;overflow-wrap:anywhere}
+/* فقط جدول پنج‌ستونی وزن فروشگاه؛ سایر جدول‌های محموله دست‌نخورده بمانند. */
+@media (min-width:901px){
+  #modal .bt-table.st38-weight-shipment-table th{white-space:normal;line-height:1.4}
+  #modal .bt-table.st38-weight-shipment-table th:nth-child(1){width:6%}
+  #modal .bt-table.st38-weight-shipment-table th:nth-child(2){width:25%}
+  #modal .bt-table.st38-weight-shipment-table th:nth-child(3),
+  #modal .bt-table.st38-weight-shipment-table th:nth-child(4){width:13%}
+  #modal .bt-table.st38-weight-shipment-table th:nth-child(5){width:43%}
+}
+@media (max-width:900px){
+  #modal .bt-table.store-shipment-table td{flex-wrap:wrap;gap:4px}
+  #modal .bt-table.store-shipment-table td::before{max-width:100%;white-space:normal}
+}
+
+/* نوبت‌های محاسبهٔ وزن: فیلدها و ناخالصی‌های هر نوبت در سلول مستقل. */
+#modal .wh-weight-table{table-layout:fixed;min-width:0}
+#modal .wh-weight-table th:nth-child(1){width:10%}
+#modal .wh-weight-table th:nth-child(2){width:18%}
+#modal .wh-weight-table th:nth-child(3){width:42%}
+#modal .wh-weight-table th:nth-child(4){width:12%}
+#modal .wh-weight-table th:nth-child(5){width:18%}
+#modal .wh-weight-table .wh-weight-table-row.is-active td{background:#f8fafc}
+#modal .wh-weight-table label{display:grid;gap:4px;min-width:0;font-size:11px;font-weight:700}
+#modal .wh-weight-table :is(input,select){box-sizing:border-box;width:100%;height:38px;min-width:0;max-width:100%;padding:4px 7px;border:1px solid #cfd8df;border-radius:8px;font:inherit}
+#modal .wh-weight-table input{direction:ltr;text-align:right}
+#modal .wh-weight-table .wh-tare-groups{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0;width:100%}
+#modal .wh-weight-table .wh-tare-group{display:flex;flex-wrap:wrap;align-items:end;gap:6px;min-width:0;max-width:100%}
+#modal .wh-weight-table .wh-tare-kind{flex:1 1 110px;width:auto;min-width:0}
+#modal .wh-weight-table .wh-tare-amount{flex:1 1 75px;width:auto;min-width:0}
+#modal .wh-weight-table .wh-tare-remove{flex:0 0 auto;min-height:38px}
+@media (max-width:900px){
+  #modal .wh-weight-table td{flex-wrap:wrap}
+  #modal .wh-weight-table td::before{max-width:100%;white-space:normal}
+  #modal .wh-weight-table :is(.wh-gross,.wh-tare-groups){width:100%;min-width:0}
+}
+
+/* اقلام آماده‌سازی انبار: هر کنترل داخل ستون مرتبط قرار دارد. */
+#appView #content .wh-prep-table{table-layout:fixed}
+#appView #content .wh-prep-table th:first-child{width:5%}
+#appView #content .wh-prep-table th:nth-child(5){width:22%}
+#appView #content .wh-prep-table th:nth-child(6){width:9%}
+#appView #content .wh-prep-table td{min-width:0;overflow-wrap:anywhere}
+#appView #content .wh-prep-table :is(.wh38-weight,.wh38-cell-box,.wh38-note-box){min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+#appView #content .wh-prep-table .wh38-cell-label{display:block}
+#appView #content .wh-prep-table .wh38-note-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;padding:0 8px}
+#appView #content .wh-prep-table textarea{width:100%;min-width:0;min-height:42px;resize:vertical;border:0;background:transparent;font:inherit}
+@media(max-width:900px){
+  #appView #content .wh-prep-table td{flex-wrap:wrap}
+  #appView #content .wh-prep-table td::before{white-space:normal}
+  #appView #content .wh-prep-table :is(.wh38-weight,.wh38-note-box,.wh38-cell-box){width:100%}
+}
+
+/* اقلام سرویس‌های فروشگاه؛ عملیات هر محصول در همان ردیف باقی می‌ماند. */
+#appView #content .sr318-table{table-layout:fixed}
+#appView #content .sr318-table th:first-child{width:5%}
+#appView #content .sr318-table th:last-child{width:35%}
+#appView #content .sr318-table td{min-width:0;overflow-wrap:anywhere}
+#appView #content .sr318-table .sr318-product{display:block;white-space:normal;overflow-wrap:anywhere}
+#appView #content .sr318-table .sr318-weights{display:flex;flex-wrap:wrap;gap:4px;min-width:0;max-width:100%;white-space:normal}
+#appView #content .sr318-table .sr318-wts{white-space:normal;overflow-wrap:anywhere}
+#appView #content .sr318-table .sr-table-ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:6px;width:100%;min-width:0;max-width:100%}
+#appView #content .sr318-table .sr-table-ops .btn{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:4px;width:100%;min-width:0;max-width:100%;height:auto;min-height:38px;padding:5px 6px;line-height:1.4;white-space:normal;text-align:center}
+#appView #content .sr318-table .sr-table-ops .btn .svg{flex:0 0 auto}
+#appView #content .sr318-table .sr-table-weight{box-sizing:border-box;display:flex;align-items:center;gap:4px;width:100%;min-width:0;max-width:100%}
+#appView #content .sr318-table .sr-table-weight input{box-sizing:border-box;flex:1 1 0;width:100%;min-width:0;max-width:100%;height:38px;padding-inline:5px}
+#appView #content .sr318-table .sr-table-weight b{flex:0 0 auto;font-size:11px;white-space:nowrap}
+@media (min-width:901px) and (max-width:1200px){#appView #content .sr318-table .sr-table-ops{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){#appView #content .sr318-table .sr-table-ops{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#appView #content .sr318-table .sr318-final{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:900px){
+  #appView #content .sr318-table td{flex-wrap:wrap}
+  #appView #content .sr318-table td::before{white-space:normal}
+  #appView #content .sr318-table .sr-table-ops{width:100%}
+}
+
+/* سوابق سفارش مدیر */
+#appView #content .adm-orders-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){
+  #appView #content .adm-orders-table td{flex-wrap:wrap}
+  #appView #content .adm-orders-table .bt-cell-main,#appView #content .adm-orders-table .bt-cell-sub{min-width:0;overflow-wrap:anywhere}
+}
+
+/* فهرست برنامه‌ریزی ترابری */
+#appView #content .tp-plan-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content .tp-plan-table td{flex-wrap:wrap}}
+
+/* کارتابل راننده */
+#appView #content .dsp-driver-table td{min-width:0;overflow-wrap:anywhere}
+#appView #content .dsp-driver-table .dsp-table-summary,#appView #content .dsp-driver-table .dsp-table-actions{display:flex;flex-wrap:wrap;gap:5px;min-width:0;max-width:100%}
+#appView #content .dsp-driver-table .dsp-table-actions .btn{white-space:normal}
+@media(max-width:900px){#appView #content .dsp-driver-table td{flex-wrap:wrap}}
+#appView #content .dsp-driver-table .bt-cell-main{white-space:normal;overflow-wrap:anywhere;overflow:visible}
+#appView #content .dsp-dispatch-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content .dsp-dispatch-table td{flex-wrap:wrap}}
+#appView #content .dsp-driver-stage .dsp-driver-table .dsp-store-customer-box{max-width:100%!important;white-space:normal!important;min-width:0;flex-wrap:wrap}
+/* سرویس‌های ارسال‌شده از انبار به فروش */
+#appView #content .sr-ship-table tr.sr-ship-row{display:table-row}
+#appView #content .sr-ship-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content .sr-ship-table tr.sr-ship-row{display:block}#appView #content .sr-ship-table td{flex-wrap:wrap}}
+#appView #content :is(.wh-early-pickup-table,.gt-pickup-search-table) td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content :is(.wh-early-pickup-table,.gt-pickup-search-table) td{flex-wrap:wrap}}
+/* سفارش‌های ثبت‌شده و محموله‌های فروشگاه */
+#appView #content .st-registered-list{display:block;width:100%;min-width:0}
+#appView #content :is(.st-registered-table,.st-delivery-table) td{min-width:0;overflow-wrap:anywhere}
+#appView #content .st-table-progress,#appView #content .st-table-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#appView #content .st-registered-table .st-registered-service{white-space:normal}
+@media(max-width:900px){#appView #content :is(.st-registered-table,.st-delivery-table) td{flex-wrap:wrap}#appView #content .st-registered-scroll{overflow:visible}}
+/* اسناد تحویل مشتری و اسناد سرویس فروشگاه در انبار */
+#appView #content :is(.wh-delivered-table,.wh-store-document-table) tr.wh-delivered-row{min-width:0}
+#appView #content :is(.wh-delivered-table,.wh-store-document-table) td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content :is(.wh-delivered-table,.wh-store-document-table) td{flex-wrap:wrap}}
+/* سفارش‌های آینده و سوابق فروش */
+#appView #content :is(.future-order-table,.sales-history-table) td{min-width:0;overflow-wrap:anywhere}
+#appView #content .future-order-table td small{display:block}
+#appView #content .future-order-table .future-empty-cell::before{display:none}
+#appView #content .future-order-table .future-empty-cell>.sd-empty{box-sizing:border-box;width:100%;min-width:0}
+#appView #content .fx-table-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+@media(max-width:900px){#appView #content :is(.future-order-table,.sales-history-table) td{flex-wrap:wrap}}
+#appView #content .dsp-returns-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content .dsp-returns-table td{flex-wrap:wrap}}
+/* جدول خروج قدیمی در خانه و ستون‌های پخش نگهبانی */
+#appView #content .gate-legacy-table td{min-width:0;overflow-wrap:anywhere}
+#appView #content .gate-legacy-actions{display:flex;flex-wrap:wrap;gap:6px}
+#appView #content .gate-dispatch-col .gate-legacy-table,#appView #content .gate-dispatch-col .gate-legacy-table tbody,#appView #content .gate-dispatch-col .gate-legacy-table tr,#appView #content .gate-dispatch-col .gate-legacy-table td{display:block;width:auto}
+#appView #content .gate-dispatch-col .gate-legacy-table thead{display:none}
+#appView #content .gate-dispatch-col .gate-legacy-table tr{height:auto;margin:0 0 8px;padding:6px 4px;border:1px solid var(--line);border-radius:12px}
+#appView #content .gate-dispatch-col .gate-legacy-table td{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#appView #content .gate-dispatch-col .gate-legacy-table td::before{content:attr(data-label);font-size:10.5px;font-weight:900;color:#6b7280}
+#appView #content .gate-dispatch-col .gate-legacy-table td.bt-col-actions::before{display:none}
+#appView #content .gate-dispatch-col .bt-table-wrap{overflow:visible;border:0}
+@media(max-width:900px){#appView #content .gate-legacy-table td{flex-wrap:wrap}}
+/* مراجعه‌های منتظر فروش و خروج‌های نگهبانی */
+#appView #content .gt-waiting-list{display:block}
+#appView #content :is(.gt-waiting-table,.gt-exit-table,.gt-pickup-exit-table) td{min-width:0;overflow-wrap:anywhere}
+#appView #content .gt-pickup-exit-table .gt-check{white-space:normal}
+@media(max-width:900px){#appView #content :is(.gt-waiting-table,.gt-exit-table,.gt-pickup-exit-table) td{flex-wrap:wrap}}
+#appView #content .wh-document-edit-table td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#appView #content .wh-document-edit-table td{flex-wrap:wrap}}
+/* اقلام قابل ویرایش فاکتور فروش و سند انبار */
+#modal .document-edit-form :is(.document-edit-invoice-table,.document-edit-warehouse-table) td{min-width:0;overflow-wrap:anywhere}
+#modal .document-edit-form :is(.document-edit-invoice-table,.document-edit-warehouse-table) td label{width:100%;min-width:0}
+#modal .document-edit-form :is(.document-edit-invoice-table,.document-edit-warehouse-table) .document-edit-line-name{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:900px){#modal .document-edit-form :is(.document-edit-invoice-table,.document-edit-warehouse-table) td{flex-wrap:wrap}#modal .document-edit-form :is(.document-edit-invoice-table,.document-edit-warehouse-table) td label{width:auto;flex:1 1 140px}}
+/* رانندگان فعال و سفارش‌های زندهٔ هر راننده */
+#appView #content .dsp-roster-table{table-layout:fixed}
+#appView #content .dsp-roster-table>thead>tr>th:last-child{width:32%}
+#appView #content :is(.dsp-roster-table,.dsp-roster-orders-table) td{min-width:0;overflow-wrap:anywhere;white-space:normal}
+#appView #content .dsp-roster-table .dsp-roster-foot{display:flex;gap:5px;flex-wrap:wrap}
+#appView #content .dsp-roster-table .dsp-roster-foot span{min-width:0;overflow-wrap:anywhere}
+#appView #content .dsp-roster-orders-table{font-size:11px}
+@media(max-width:900px){#appView #content :is(.dsp-roster-table,.dsp-roster-orders-table) td{flex-wrap:wrap}#appView #content .dsp-roster-table>tbody>tr>td:last-child>.bt-table-wrap{flex:1 1 100%;min-width:0}}
+/* فهرست محموله‌های پخش فروش؛ بدون اسکرول افقی در موبایل */
+#appView #content .bt-table.sales-distribution-table{min-width:0;width:100%}
+#appView #content .bt-table.sales-distribution-table :is(th,td){overflow-wrap:anywhere;white-space:normal}
+@media(max-width:900px){
+ #appView #content .bt-table.sales-distribution-table tr.sales-delivery-summary-row{display:block!important;height:auto!important;width:auto!important;margin:0 0 8px!important;padding:6px 4px!important}
+ #appView #content .bt-table.sales-distribution-table tr.sales-delivery-summary-row>td{display:flex!important;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;width:auto!important;height:auto!important;text-align:right;border:0!important}
+ #appView #content .bt-table.sales-distribution-table tr.sales-delivery-summary-row>td::before{content:attr(data-label);font-size:10.5px;color:#6b7280;font-weight:900}
+ #appView #content .bt-table.sales-distribution-table tr.sales-delivery-summary-row>td.bt-col-actions::before{display:none}
+}
+#modal :is(.sales-store-delivery-items-table,.sales-delivery-items-table,.sr-ship-items-table) td{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){#modal :is(.sales-store-delivery-items-table,.sales-delivery-items-table,.sr-ship-items-table) td{flex-wrap:wrap}}
+#appView #content .gt-exit-items-table td{min-width:0;overflow-wrap:anywhere}
+#appView #content .gt-exit-items-table .gt-check{min-width:0;white-space:normal}
+@media(max-width:900px){#appView #content .gt-exit-items-table td{flex-wrap:wrap}}
+#modal .document-edit-methods-table td{min-width:0;overflow-wrap:anywhere}
+#modal .document-edit-methods-table td label{width:100%;min-width:0}
+#modal .document-edit-methods-table .document-edit-method-extra{flex-wrap:wrap}
+#modal .document-edit-methods-table .document-edit-method-extra>label{flex:1 1 120px}
+@media(max-width:900px){#modal .document-edit-methods-table td{flex-wrap:wrap}#modal .document-edit-methods-table td>label,#modal .document-edit-methods-table td>.document-edit-method-extra{width:auto;flex:1 1 140px}}
+
+/* اقلام قابل ویرایش سفارش؛ پیشنهاد محصول داخل جدول بریده نمی‌شود. */
+.draft-lines-wrap{overflow:visible}
+.draft-lines-table th:nth-child(1){width:7%}
+.draft-lines-table th:nth-child(2){width:30%}
+.draft-lines-table th:nth-child(3){width:13%}
+.draft-lines-table th:nth-child(4){width:15%}
+.draft-lines-table th:nth-child(5){width:27%}
+.draft-lines-table th:nth-child(6){width:8%}
+.draft-lines-table td{padding:6px}
+.draft-lines-table .sd-line-cell{width:100%;min-width:0}
+.draft-lines-table .input-shell{box-sizing:border-box;width:100%;height:44px;min-height:44px}
+.draft-lines-table .input-shell input,.draft-lines-table .input-shell select{min-width:0;width:100%}
+.draft-lines-table .draft-product{position:relative}
+.draft-lines-table .product-suggest:empty{display:none}
+.draft-lines-table .product-suggest{max-height:260px;overflow:auto;z-index:40}
+.draft-lines-table tr:focus-within{position:relative;z-index:2}
+@media(max-width:900px){
+ .draft-lines-table td{align-items:flex-start}
+ .draft-lines-table td::before{width:62px;padding-top:12px}
+ .draft-lines-table .sd-line-cell{flex:1;min-width:0}
+}
+
+/* فهرست‌های مستقل مدیریت */
+#appView .adm-data-table tr.adm-row{display:table-row;padding:0;box-shadow:none;border:0}
+#appView .adm-data-table td{overflow-wrap:anywhere}
+#appView .adm-data-table .adm-actions{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start}
+#appView .adm-data-table .adm-price input{min-width:0;max-width:100%}
+@media(max-width:900px){
+ #appView .adm-data-table tr.adm-row{display:block;padding:6px 4px;border:1px solid var(--line)}
+ #appView .adm-data-table td>div{min-width:0;flex:1}
+}
+
+/* حساب مشتری: فاکتورها و دریافت‌های هر فاکتور، دو جدول مستقل. */
+.cust-debt-table,.cust-receipts-table{overflow-wrap:anywhere}
+.cust-debt-table th:nth-child(1){width:16%}
+.cust-debt-table th:nth-child(2){width:21%}
+.cust-debt-table th:nth-child(3){width:49%}
+.cust-debt-table th:nth-child(4){width:14%}
+.cust-debt-table .cust-debt-invoice,.cust-receipts-table .cust-debt-receipt{border:0;border-radius:0;padding:0;margin:0}
+.cust-receipts-table .cust-debt-receipt{display:table-row}
+.cust-debt-values{display:grid;margin:0}
+@media(max-width:900px){
+ .cust-debt-table td,.cust-receipts-table td{min-width:0;overflow-wrap:anywhere}
+ .cust-debt-table td[data-label="دریافت‌ها"]{display:block}
+ .cust-debt-table td[data-label="دریافت‌ها"]::before{display:block;margin-bottom:6px}
+ .cust-receipts-table .cust-debt-receipt{display:block;padding:6px 4px;border:1px solid var(--line)}
+}
+@media(min-width:901px){#appView .adm-data-table tr.adm-row{display:table-row!important}}
+@media(max-width:900px){#appView .adm-data-table tr.adm-row{display:block!important}}
+#appView #content .drv-lines table{width:100%;min-width:0;max-width:100%;table-layout:fixed}
+#appView .adm-data-table .drv-detail-row td{padding:4px 12px 12px}
+#appView .drv-lines-table td{overflow-wrap:anywhere}
+@media(max-width:900px){#appView .adm-data-table .drv-detail-row td{display:block}#appView .adm-data-table .drv-detail-row td::before{display:none}}
+#appView .cust-list-table tr.cust-row{display:table-row;padding:0;border:0;box-shadow:none}
+#appView .cust-list-table td{overflow-wrap:anywhere}
+@media(max-width:900px){#appView .cust-list-table tr.cust-row{display:block;padding:6px 4px;border:1px solid var(--line)}}
+#appView .trc-scroll table.trc-data-table{min-width:0;table-layout:fixed}
+#appView .trc-data-table td{overflow-wrap:anywhere}
+@media(max-width:900px){#appView .trc-scroll{overflow:visible}#appView .trc-data-table td{width:auto} }
+.settings-users-table td,.audit-table td{overflow-wrap:anywhere}
+@media(max-width:900px){#appView .table-wrap.bt-table-wrap{overflow:visible}}
+.adm-data-table details,.adm-data-table .adm-detail{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.adm-data-table pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%}
+.whh-order-items td{overflow-wrap:anywhere}
+@media(max-width:900px){.whh-order-items td{min-width:0}.whh-order-items td[data-label="وضعیت و ثبت‌کننده"]{display:block}.whh-order-items td[data-label="وضعیت و ثبت‌کننده"]::before{display:block}}
+.adm-report-table td,.adm-backups-table td{overflow-wrap:anywhere}
+.adm-backup-row-actions{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:900px){#appView .adm-table-wrap.bt-table-wrap{overflow:visible}}
+.draft-not-picked{color:var(--muted);font-size:10px}
+
+/* جلوگیری از شکستن دکمه‌های انبار در نمای رومیزی و تبلت پهن. */
+@media(min-width:901px){
+ #appView #content .wh-orders-table .bt-actions .btn{white-space:nowrap!important;flex:0 0 auto;max-width:none}
+}
+@media(max-width:900px){
+ #appView #content .wh-orders-table td:nth-child(2){max-width:none;white-space:normal}
+ #appView #content .wh-orders-table td:nth-child(2) .bt-cell-main{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;min-width:0}
+}
+
+/* برگهٔ وزن مشتری عادی: کادرهای هر محصول هم‌ارتفاع و یادداشت‌ها هم‌اندازه‌اند. */
+#appView #content .wh-prep-table .wh38-note-box{
+ height:44px!important;min-height:44px!important;max-height:44px!important;
+ align-items:center!important;padding:0 8px!important;
+}
+#appView #content .wh-prep-table .wh38-note-box textarea{
+ height:32px!important;min-height:0!important;max-height:32px!important;
+ overflow-y:auto!important;resize:none!important;line-height:1.4!important;
+}
+#appView #content .wh-prep-table .wh38-note-count{padding-top:0!important}
+#appView #content .wh-prep-table .wh-weight-main{
+ height:44px!important;min-height:44px!important;flex-wrap:nowrap!important;align-items:center!important;padding:0 6px!important;
+}
+#appView #content .wh-prep-table .wh-weight-main input{
+ flex:1 1 0!important;width:0!important;min-width:0!important;height:40px!important;
+}
+#appView #content .wh-prep-table .wh-weight-main .wh-weight-open{
+ flex:0 0 auto!important;white-space:nowrap!important;
+}
+
+/* فهرست‌های فروش: ستون‌ها بر اساس محتوا و بدون باز شدن اضافی دکمه‌ها. */
+@media(min-width:901px){
+ #appView #content .phone-queue-table{table-layout:auto}
+ #appView #content .phone-queue-table :is(th,td):nth-child(2),
+ #appView #content .phone-queue-table :is(th,td):nth-child(5){width:1%;white-space:nowrap}
+ #appView #content .sd-flow-table{table-layout:auto;width:100%;max-width:100%}
+ #appView #content .sd-flow-table :is(th,td){width:1%;white-space:nowrap}
+ #appView #content .sd-flow-table :is(th,td):first-child{max-width:320px}
+ #appView #content .sd-flow-table td.bt-col-actions{width:1%}
+ #appView #content .sd-flow-table .bt-actions .btn{white-space:nowrap!important;flex:0 0 auto;max-width:none}
+}
+/* تراز دکمهٔ حذف و کادرها در جدول اقلام سه فرم فروش. */
+#appView #content :is(#orderLines,#phone-lines,#future-lines) .draft-lines-table .sd-line-del{margin:0!important;vertical-align:middle}
+@media(max-width:900px){
+ #appView #content :is(#orderLines,#phone-lines,#future-lines) .draft-lines-table td[data-label="عملیات"]{align-items:center}
+}
+/* جستجوی مشتری کوتاه و دکمهٔ تغییر کنار آن، بدون کش آمدن دکمه. */
+#appView #content .sales-customer-search-row{display:flex;align-items:center;gap:8px;min-width:0}
+#appView #content .sales-customer-search-field{position:relative;flex:0 1 320px;min-width:0}
+#appView #content .sales-customer-search-row [data-sales-customer-clear]{flex:0 0 auto;width:auto;max-width:100%;white-space:nowrap}
+#appView #content .sales-customer-search-row [data-sales-customer-clear][hidden]{display:none!important}
+
+/* نگهبانی: ردیف شبکه‌ای پخش باید با محتوای چندخطی رشد کند، نه ارتفاع ثابت جدول. */
+#appView[data-cartable-page="gate"] #content .gate-dispatch-table tbody .gate-dispatch-table-row{height:auto!important;max-height:none!important;min-height:52px}
+#appView[data-cartable-page="gate"] #content .gate-dispatch-table tbody .gate-dispatch-table-row>td{height:auto;max-height:none}
+#appView[data-cartable-page="gate"] #content .gt-pickup-recipient{display:block;font-size:11px;overflow-wrap:anywhere}
+#appView[data-cartable-page="gate"] #content .gt-pickup-search-table .bt-actions{flex-wrap:wrap}
+
+/* Review queues match their normal store-order tables; detail rows stay readable on mobile. */
+.store-addition-queue{min-width:0;margin:0 0 16px}
+.store-addition-queue h3{margin:0 0 6px;font-size:15px}
+.store-addition-queue p{margin:0 0 10px;color:var(--muted);font-size:12px}
+#modal .store-addition-review{min-width:0}
+#modal .store-addition-review h3{margin:18px 0 8px;font-size:14px}
+#modal .store-addition-review p{color:var(--muted);line-height:1.8}
+#modal .store-addition-detail-table th,#modal .store-addition-detail-table td{white-space:normal;overflow-wrap:anywhere}
+#modal .store-addition-detail-table th:first-child{width:9%}
+#modal .store-addition-detail-table th:nth-child(2){width:27%}
+#modal .store-addition-detail-table th:nth-child(3),#modal .store-addition-detail-table th:nth-child(4){width:14%}
+@media(max-width:900px){
+ #modal .store-addition-detail-table td{flex-wrap:wrap;overflow-wrap:anywhere}
+ #modal .store-addition-review .modal-actions{display:flex;flex-wrap:wrap;gap:8px}
+ #modal .store-addition-review .modal-actions .btn{flex:1 1 150px;white-space:normal}
+}
+
+/* Read-only live warehouse weights; an ordinary draft is not a delivery. */
+.sales-live-weights-list{display:grid;gap:3px;list-style:none;margin:6px 0 0;padding:0;min-width:0}
+.sales-live-weights-list li{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:11px;line-height:1.6;overflow-wrap:anywhere}
+.sales-live-weights-list li span{color:var(--muted,#667085)}
+#modal .sales-live-weights{padding:12px;margin:14px 0;border:1px solid var(--line);border-radius:12px;background:#f8f9fb}
+#modal .sales-live-weights h3{margin:0 0 4px;font-size:14px}
+#modal .sales-live-weights p{margin:0;color:var(--muted);font-size:12px}
+.stl-prior-balance{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px;margin-top:12px;border:1px solid var(--line,#d9e1e8);border-radius:12px;background:var(--panel,#fff);font-size:13px}
+.stl-prior-balance small{flex-basis:100%;color:var(--muted,#667085)}
+
+/* جدول سفارش‌های آتی: ستون‌های مستقل و عملیات فشرده؛ جزئیات بیعانه در پنجره سفارش. */
+#appView #content .future-order-table td,#appView #content .future-order-table th{padding-inline:6px}
+#appView #content .future-order-table .fx-customer,#appView #content .future-order-table .fx-schedule{min-width:0;max-width:100%}
+#appView #content .future-order-table .fx-status{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+#appView #content .future-order-table .fx-schedule span{display:block;line-height:1.7}
+#appView #content .future-order-table td.bt-col-actions{width:auto}
+#appView #content .future-order-table td.bt-col-actions .btn{min-height:40px;white-space:normal;line-height:1.4}
+@media(max-width:900px){#appView #content .future-order-table colgroup{display:none}#appView #content .future-order-table td{padding-inline:10px}#appView #content .future-order-table .fx-customer,#appView #content .future-order-table .fx-schedule{text-align:left}#appView #content .future-order-table td.bt-col-actions .btn{min-height:44px;width:100%}}
+
+/* جدول سفارش‌های ثبت‌شدهٔ فروشگاه: فضای بیشتر برای سه عملیات، بدون اثر بر جداول دیگر. */
+#appView #content .st-registered-list .bt-table-wrap:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media(min-width:901px){
+ #appView #content .st-registered-table{min-width:1000px}
+ #appView #content .st-registered-table th:nth-child(1){width:16%}
+ #appView #content .st-registered-table th:nth-child(2){width:10%}
+ #appView #content .st-registered-table th:nth-child(3){width:14%}
+ #appView #content .st-registered-table th:nth-child(4){width:11%}
+ #appView #content .st-registered-table th:nth-child(5){width:6%}
+ #appView #content .st-registered-table th:nth-child(6){width:11%}
+ #appView #content .st-registered-table th:nth-child(7){width:32%}
+ #appView #content .st-registered-table td.bt-col-actions{width:auto}
+ #appView #content .st-registered-table .st-table-actions{justify-content:center}
+ #appView #content .st-registered-table .st-table-actions .btn{flex:0 0 auto}
+ #appView #content .st-registered-table .st-table-actions .badge{flex:0 0 100%;justify-content:center}
+ #appView #content .st-registered-table td[data-label="وضعیت"] .badge{white-space:nowrap!important}
+@media (max-width:640px){#appView #content .st-registered-table td[data-label="وضعیت"] .badge{max-width:100%;white-space:normal!important;overflow-wrap:anywhere}}
+}
+#appView #content .sr318-table textarea[data-sr-note-item]{width:100%;min-width:0;max-width:100%;box-sizing:border-box;resize:vertical}
+.wh-document-note-control textarea[data-sr-note-general]{width:100%;max-width:100%;box-sizing:border-box}
+@media (min-width:901px){
+ #modal .bt-table.st38-weight-shipment-table th:nth-child(1){width:5%}
+ #modal .bt-table.st38-weight-shipment-table th:nth-child(2){width:20%}
+ #modal .bt-table.st38-weight-shipment-table th:nth-child(3){width:20%}
+ #modal .bt-table.st38-weight-shipment-table th:nth-child(4),#modal .bt-table.st38-weight-shipment-table th:nth-child(5){width:12%}
+ #modal .bt-table.st38-weight-shipment-table th:nth-child(6){width:31%}
+}
+
+/* v1.1.35 — [hidden] باید بر display کامپوننت‌ها اولویت داشته باشد؛
+   وگرنه دکمه‌ها و جعبه‌هایی که با hidden پنهان می‌شوند (مثل «بازگشت به ورود عادی»
+   و جعبهٔ پلاک هنگام «بدون وسیله») روی صفحه می‌مانند. */
+[hidden]{display:none!important}
