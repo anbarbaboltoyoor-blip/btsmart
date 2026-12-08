@@ -367,7 +367,7 @@ d68380d28269be8aaaa429f076099733412d2cbaad6513520b4f03f280bcebb3  ./scripts/sql-
 41507379edbba1fb931cde84f678ffaf9d73507865a679bbfcb72ffd360a457f  ./scripts/start-hidden.ps1
 80f61b6baa06c1b5d515395f1bfb838440e1d9172dc5a7c8fff8fd95b90ff79b  ./scripts/start.ps1
 df89d79475a7dbf448ba1c9f9c7b405b3b8bb790fb54cbd53ee19bd6aca61979  ./scripts/update-checksums.py
-f3a33cefce6398dfbcf5037a5de6e39231d76199a3732eaa1e8783753a0b2344  ./scripts/version.js
+665afe3e56a31a1531cabc77691e66da3049071052b26e484a62e47c2f2a6d6e  ./scripts/version.js
 7d6bcdb1a51661fa76dce14a742c5238db26535e24cb1a3731c3c303e412cf7b  ./scripts/weighbridge-bridge.js
 82e406fb3373861873d279f2e6846b87a8ae83ebadcf2e33c525932ea296debc  ./server.js
 214aafd8db3e3cec9dc66acebee8395630881d500ee7deeda46c9bfe687e0c32  ./tests/admin-order-dossier.test.js

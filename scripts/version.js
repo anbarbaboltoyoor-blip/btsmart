@@ -101,24 +101,33 @@ function textTargets(version) {
   return targets;
 }
 
-function plan(version) {
+// فایل‌های متنی؛ خالص و بدون نوشتن.
+function textIssues(version) {
   const issues = [];
   for (const target of textTargets(version)) {
     const before = read(target.file);
     const after = target.fn(before);
     if (before !== after) issues.push({ file: target.file, why: target.why, write: () => fs.writeFileSync(path.join(ROOT, target.file), after) });
   }
-  // فایل .cmd از PS1 ساخته می‌شود و باید بایت‌به‌بایت همان خروجی باشد.
-  const expectedCmd = buildInstaller({ write: false }).buffer;
-  const actualCmd = fs.readFileSync(path.join(ROOT, 'windows-installer/BabolToyor-Setup.cmd'));
-  if (!actualCmd.equals(expectedCmd)) {
-    issues.push({
-      file: 'windows-installer/BabolToyor-Setup.cmd',
-      why: 'بازتولید از Install-BabolToyor.ps1',
-      write: () => fs.writeFileSync(path.join(ROOT, 'windows-installer/BabolToyor-Setup.cmd'), expectedCmd),
-    });
-  }
   return issues;
+}
+
+// فایل .cmd از PS1 ساخته می‌شود و باید بایت‌به‌بایت همان خروجی باشد.
+// این بررسی باید پس از نوشتن PS1 انجام شود، وگرنه .cmd از متن کهنه ساخته می‌شود.
+function cmdIssue() {
+  const expected = buildInstaller({ write: false }).buffer;
+  const actual = fs.readFileSync(path.join(ROOT, 'windows-installer/BabolToyor-Setup.cmd'));
+  if (actual.equals(expected)) return null;
+  return {
+    file: 'windows-installer/BabolToyor-Setup.cmd',
+    why: 'بازتولید از Install-BabolToyor.ps1',
+    write: () => fs.writeFileSync(path.join(ROOT, 'windows-installer/BabolToyor-Setup.cmd'), expected),
+  };
+}
+
+function plan(version) {
+  const command = cmdIssue();
+  return command ? [...textIssues(version), command] : textIssues(version);
 }
 
 function bundleIssue() {
@@ -141,8 +150,11 @@ function report(issues, extra) {
 }
 
 function sync(version) {
-  const issues = plan(version);
+  const issues = textIssues(version);
   for (const issue of issues) issue.write();
+  // .cmd پس از به‌روزرسانی PS1 بازتولید می‌شود تا عنوانش با نسخهٔ جدید یکی باشد.
+  const command = cmdIssue();
+  if (command) { command.write(); issues.push(command); }
   let bundles = bundleIssue();
   if (bundles) { buildUi(); bundles = bundleIssue(); }
   const problems = ensureReleaseNotes(version).filter((p) => p.startsWith('مدخل'));
