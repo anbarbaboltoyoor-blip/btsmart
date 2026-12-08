@@ -2,6 +2,7 @@
 /* v37.33.0 — فرم‌ها و سربرگ‌های مدرن و شیک در سراسر سامانه */
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
@@ -72,7 +73,7 @@ test('buttons, item rows and sticky action bars are modernized',()=>{
 });
 
 test('updated assets are cache-busted for the current bundle',()=>{
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
-  assert.match(html,/compatibility\.css\?v=37\.50\.0/);
-  assert.match(html,/app\.js\?v=37\.50\.0/);
+  assertPinned(html,'theme.css');
+  assertPinned(html,'compatibility.css');
+  assertPinned(html,'app.js');
 });

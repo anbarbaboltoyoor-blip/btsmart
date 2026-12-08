@@ -9,9 +9,9 @@ const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 
 test('stylesheet موبایل پس از دو stylesheet اصلی بارگذاری و در allowlist ثبت شده است', () => {
   const html = read('public/index.html');
-  const core = html.indexOf('href="/styles.css"');
+  const core = html.indexOf('href="/styles.css');
   const design = html.indexOf('href="/design.css');
-  const mobile = html.indexOf('href="/mobile.css"');
+  const mobile = html.indexOf('href="/mobile.css');
   assert.ok(core >= 0 && design > core && mobile > design, 'ترتیب cascade باید styles → design → mobile باشد');
   assert.match(html, /name="viewport"[^>]*viewport-fit=cover/);
   assert.match(read('lib/http.js'), /'\/mobile\.css':\s*\{\s*file:\s*'mobile\.css',\s*type:\s*'text\/css/);
@@ -20,8 +20,8 @@ test('stylesheet موبایل پس از دو stylesheet اصلی بارگذار�
 
 test('لایهٔ responsive نهایی بعد از تمام سبک‌ها بارگذاری می‌شود و حاشیهٔ کارتابل را حفظ می‌کند', () => {
   const html = read('public/index.html');
-  const transport = html.indexOf('href="/transport-resources.css"');
-  const responsive = html.indexOf('href="/responsive.css"');
+  const transport = html.indexOf('href="/transport-resources.css');
+  const responsive = html.indexOf('href="/responsive.css');
   const css = read('public/responsive.css');
   assert.ok(transport >= 0 && responsive > transport);
   assert.match(read('lib/http.js'), /'\/responsive\.css':\s*\{\s*file:\s*'responsive\.css',\s*type:\s*'text\/css/);
@@ -71,9 +71,10 @@ test('هدر موبایل هم‌تراز است و دکمهٔ اعلان آیک
 });
 
 
-test('شناسه‌های نسخهٔ انتشار 37.6.0 هماهنگ هستند', () => {
-    assert.match(read('package.json'), /"version":\s*"37\.6\.0"/);
-  assert.equal(read('VERSION.txt').trim(), '37.6.0');
-  assert.match(read('lib/store.js'), /data\.meta\.version\s*=\s*'37\.6\.0'/);
-  assert.match(read('public/ui2.js'), /window\.BT_UI_BUILD\s*=\s*'37\.7\.4'/);
+test('نسخه‌بندی یکپارچه: تنها یک شماره در package.json، VERSION.txt، متای داده و نشانگر رابط', () => {
+  const version = read('RELEASE_VERSION.txt').trim();
+  assert.equal(JSON.parse(read('package.json')).version, version);
+  assert.equal(read('VERSION.txt').trim(), version, 'VERSION.txt باید آینهٔ همان شمارهٔ یکتا باشد');
+  assert.match(read('lib/store.js'), /data\.meta\.version\s*=\s*appVersion\.read\(\)/, 'متای داده باید از منبع یکتا خوانده شود');
+  assert.ok(read('public/ui2.js').includes(`window.BT_UI_BUILD='${version}'`), 'نشانگر ساخت رابط باید همان نسخهٔ یکتا باشد');
 });

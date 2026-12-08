@@ -2,6 +2,7 @@
 /* v37.33.0 — صفحهٔ ورود با طرح گرافیکی لوگوِ بنر داشبورد */
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
@@ -32,8 +33,8 @@ test('login form sits on a glass panel without changing the form contract',()=>{
   for(const id of ['id="loginForm"','id="username"','id="password"','id="showPassword"','id="loginMsg"'])
     assert.ok(html.includes(id),id);
   assert.match(css,/prefers-reduced-motion:reduce\)\{[^}]*#loginView \.login-hero/);
-  assert.match(html,/app\.js\?v=37\.50\.0/);
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
+  assertPinned(html,'app.js');
+  assertPinned(html,'theme.css');
 });
 
 test('decorative layers never intercept clicks or cover the form',()=>{

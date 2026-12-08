@@ -2,9 +2,10 @@
 
 سامانهٔ عملیات بابل طیور: نگهبانی (ثبت ورود/کنترل خروج)، فروش (سفارش عادی و فروشگاهی، تسویه)، فروشگاه (ثبت سفارش و پیگیری)، انبار (ورودی، آماده‌سازی و سرویس‌های ارسال، سوابق و گزارشات) و رانندگان/پیک‌ها.
 
-شمارهٔ انتشار عمومی در `RELEASE_VERSION.txt` است. شمارهٔ داخلی سازگاری `37.6.0` و پین‌های فایل‌های ظاهری مستقل از شمارهٔ انتشار عمومی هستند. [دریافت نسخهٔ 1.1.35 از پوشهٔ Google Drive](https://drive.google.com/drive/folders/1-k5ZiViK0i--u49KNCx8LYF8_Y-LGqx5).
+شمارهٔ نسخه تنها در `RELEASE_VERSION.txt` نگهداری می‌شود و `package.json`، `VERSION.txt`، برچسب نسخه در رابط، نام فایل‌های نصب‌کننده و کلید کش همهٔ فایل‌های محلی از همان یک عدد ساخته می‌شوند (`node scripts/version.js`). [دریافت نسخهٔ 1.1.35 از پوشهٔ Google Drive](https://drive.google.com/drive/folders/1-k5ZiViK0i--u49KNCx8LYF8_Y-LGqx5).
 
 ## اجرا
+- نسخهٔ سامانه: **یک شمارهٔ یکتا** در `RELEASE_VERSION.txt`؛ برای انتشار بعدی `node scripts/version.js --bump patch` — راهنما: `docs/versioning-fa.md`.
 - نیازمندی: ‎Node.js 22.13+‎ — بدون نصب وابستگی در سرور (‏`npm install`‏ لازم نیست؛ SQLite داخلی Node و کلاینت ACME همراه بسته است).
 - شروع: ‏`node server.js`‏
 - پایگاهداده: **SQLite (SQL واقعی)** در `DATA_DIR/baboltoyoor.db` — جداول و ستونهای ایندکسهشده؛ راهنما: `docs/sqlite-database-fa.md`.
@@ -27,6 +28,7 @@
 - تغییرات هر نسخه: ‏`CHANGELOG.md`‏ (آخرین نسخه در صدر فایل)
 - یادداشت همین نسخه: ‏`RELEASE-1.1.35-fa.md`‏
 - استقرار ویندوز سرور: ‏`docs/deployment-windows-server-2025.md`‏ • پروتکل باسکول: ‏`docs/weighbridge-pu850.md`‏
+- نسخه‌بندی یکپارچه و کلید کش فایل‌ها: `docs/versioning-fa.md`
 
 ## تست‌ها
 `npm test` — مجموعهٔ خودکار `node:test` برای API، رابط و نصب‌کننده؛ روی Node 22.13+ اجرا می‌شود (`node:sqlite` در Node 20 وجود ندارد). آزمون‌های مرورگری با نصب `playwright-core` و تنظیم `BT_CHROMIUM_PATH` اجرا می‌شوند و در محیط بدون مرورگر به‌صورت اختیاری کنار گذاشته می‌شوند.

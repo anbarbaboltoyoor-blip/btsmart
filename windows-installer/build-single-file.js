@@ -13,7 +13,11 @@ const path = require('node:path');
 const DIR = __dirname;
 const SOURCE = path.join(DIR, 'Install-BabolToyor.ps1');
 const TARGET = path.join(DIR, 'BabolToyor-Setup.cmd');
-const RELEASE_VERSION = fs.readFileSync(path.join(DIR, '..', 'RELEASE_VERSION.txt'), 'utf8').trim();
+
+// Returns the exact bytes of the generated .cmd without touching the disk when
+// write is false, so scripts/version.js can verify it byte-for-byte in CI.
+function build({ write = true } = {}) {
+const RELEASE_VERSION = require('../lib/version').read();
 
 const sourceBytes = fs.readFileSync(SOURCE);
 if (!sourceBytes.slice(0, 3).equals(Buffer.from([0xef, 0xbb, 0xbf]))) {
@@ -82,7 +86,16 @@ exit /b 1
 `;
 
 const cmd = template.replace('__PAYLOAD__', payload).replace(/\n/g, '\r\n');
-fs.writeFileSync(TARGET, Buffer.from(cmd, 'ascii'));
-console.log(`Wrote ${TARGET}`);
-console.log(`  payload: ${sourceBytes.length} bytes -> ${chunks.length} base64 lines`);
-console.log(`  cmd:     ${fs.statSync(TARGET).size} bytes`);
+const buffer = Buffer.from(cmd, 'ascii');
+if (write) fs.writeFileSync(TARGET, buffer);
+return { buffer, target: TARGET, sourceBytes: sourceBytes.length, chunks: chunks.length };
+}
+
+if (require.main === module) {
+  const result = build();
+  console.log(`Wrote ${result.target}`);
+  console.log(`  payload: ${result.sourceBytes} bytes -> ${result.chunks} base64 lines`);
+  console.log(`  cmd:     ${result.buffer.length} bytes`);
+}
+
+module.exports = { build, SOURCE, TARGET };

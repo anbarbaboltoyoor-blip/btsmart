@@ -262,19 +262,22 @@ server.js
 
 ---
 
-## ۱۲) نسخه‌ها و انتشار
+## ۱۲) نسخه‌ها و انتشار — **یکپارچه‌شده**
 
-سه شمارهٔ مستقل:
+**یک شماره** وجود دارد و بقیه از آن ساخته می‌شوند (پیاده‌سازی: `lib/version.js` + `scripts/version.js`؛ راهنما: `docs/versioning-fa.md`).
 
-| شماره | جایگاه | مقدار فعلی |
+| مقصد | مقدار فعلی | چطور هم‌خوان می‌ماند |
 |---|---|---|
-| انتشار عمومی | `RELEASE_VERSION.txt` + تگ + `RELEASE-<ver>-fa.md` + نصب‌کننده + `index.html` | `1.1.35` |
-| هویت داخلی | `VERSION.txt` + `package.json` + `lib/store.js` (پین تست) | `37.6.0` |
-| پین کش فایل‌ها | `?v=` در `index.html` | تا `37.50.0.67` |
+| منبع یکتا `RELEASE_VERSION.txt` | `1.1.35` | تنها جای دستی |
+| `VERSION.txt` / `package.json` / `meta.version` | همان | تولید خودکار (متای داده از `lib/version.js`) |
+| برچسب نسخه در `index.html` | همان | تولید خودکار |
+| کلید کش همهٔ ۲۷ ارجاع محلی CSS/JS (+ صفحات چاپ و قالب‌های چاپ) | `?v=1.1.35` | `pinAssets` / `pinUiSource` |
+| `window.BT_UI_BUILD` | همان | تولید خودکار + بازسازی باندل |
+| عنوان نصب‌کننده + `BabolToyor-Setup.cmd` + نام بسته‌ها در راهنماها | همان | تولید خودکار / بازتولید بایت‌به‌بایت |
 
-- `tests/release-version.test.js` هم‌خوانی این‌ها را اجباری می‌کند: وجود `RELEASE-1.1.35-fa.md`، لینک Google Drive نصب‌کننده، عنوان CMD، نسخهٔ footer و README/CHANGELOG.
+- گیت‌ها: `node scripts/version.js --check` (job بک‌اند CI)، `tests/version-single-source.test.js` (داخل `npm test`)، `tests/release-cache-busting.test.js` (کلید کش یکسان)، `tests/release-version.test.js` (یادداشت نسخه/نصب‌کننده/README).
 - `SHA256SUMS.txt` از **همهٔ فایل‌های گیت** (به‌جز خودش) ساخته می‌شود: `python3 scripts/update-checksums.py` (و `--check` در CI).
-- روال انتشار (طبق سند مرجع): ویرایش با anchor یکتا → `node --check` → تست قراردادی → `npm test` کامل → تأیید با مرورگر واقعی → bump سه‌شکلی پین‌ها → CHANGELOG + `RELEASE-<ver>-fa.md` → بازسازی checksums → بستهٔ `BabolToyor-<ver>` و انتشار در Releases/Drive. **بخش ۱۰ سند مرجع در همین‌جا در مخزن بریده شده است (بخش ۱۳، بند ۱).**
+- روال انتشار جدید: تغییر + تست → `node scripts/version.js --bump patch` → نوشتن `RELEASE-<v>-fa.md` و مدخل CHANGELOG → تأیید مرورگر → `update-checksums.py` → `--check`. **بخش ۱۰ سند مرجع همچنان در مخزن بریده شده است (بخش ۱۳، بند ۱).**
 
 ---
 
@@ -283,9 +286,9 @@ server.js
 | # | شدت | یافته | شاهد |
 |---|---|---|---|
 | ۱ | بالا | **سند مرجع پروژه ناقص است**؛ متن در میانهٔ گام ۷ فرآیند انتشار قطع شده و بخش‌های بعدی از بین رفته است | `docs/PROJECT-PROMPT-fa.md:192` → `...[truncated 3885 chars]` |
-| ۲ | بالا | همان سند از کد عقب است: «نسخهٔ مبنا ۳۷٫۴۳٫۰»، «Node ≥۲۲٫۵»، «۴۳۴ تست / ۷۶ فایل»، «۱۷ جدول موجودیتی» | کد: `VERSION.txt=37.6.0`، `RELEASE_VERSION.txt=1.1.35`، `engines >=22.13.0`، ۹۴۷ تست/۳۴۳ فایل، ۱۹+۴+۲ جدول |
+| ۲ | بالا | همان سند از کد عقب است: «نسخهٔ مبنا ۳۷٫۴۳٫۰»، «Node ≥۲۲٫۵»، «۴۳۴ تست / ۷۶ فایل»، «۱۷ جدول موجودیتی» | کد: `RELEASE_VERSION.txt=1.1.35`، `engines >=22.13.0`، ۹۵۳ تست/۳۴۴ فایل، ۱۹+۴+۲ جدول (بخش‌های نسخه در همان سند اصلاح شد) |
 | ۳ | متوسط | سند به فایل‌هایی ارجاع می‌دهد که وجود ندارند (`lib/catalog.js`) یا ساختارشان عوض شده (`public/app.js` اکنون از `ui-src` ساخته می‌شود) | `ls lib/catalog.js` → MISS؛ `ui-src/manifest.json` |
-| ۴ | متوسط | سه هویت نسخه با فاصلهٔ زیاد (`1.1.35` / `37.6.0` / پین `37.50.0.67`) → گزارش خطای کاربر مبهم می‌شود | `VERSION.txt`, `RELEASE_VERSION.txt`, `public/index.html` |
+| ۴ | ~~متوسط~~ **حل شد** | سه هویت نسخه (`1.1.35` / `37.6.0` / پین `37.50.0.67`) با نسخه‌بندی یکپارچه جایگزین شد: یک عدد منبع و بقیه تولیدشده | `scripts/version.js`، `lib/version.js`، `docs/versioning-fa.md`، تست `version-single-source` |
 | ۵ | کم | سرو فایل استاتیک همگام است (`fs.readFileSync` در هر درخواست)؛ با فایل‌های بزرگ (`logo-with-text.png` ≈۱٫۱MB، `app.js` ≈۶۱۱KB) در هم‌زمانی بالا گلوگاه event-loop است | `lib/http.js serveStatic` |
 | ۶ | کم | داده‌ها هنوز در حافظه آینه می‌شوند و `Proxy` سراسری باقی است؛ گزارش‌ها کامل به SQL منتقل نشده‌اند (خودِ مستندات هم آن را «کار باقی‌مانده» می‌شناسد) | `docs/remaining-work-fa.md` بند «موارد نیازمند مرحلهٔ بعد» |
 | ۷ | کم | نشست‌ها در حافظه‌اند ⇒ هر ری‌استارت همه را خارج می‌کند (رفتار مستندشده، اما در آپدیت‌های روزانه باید به کاربر اطلاع داده شود) | `lib/security.js:58` |
@@ -309,7 +312,7 @@ server.js
 | باسکول | `lib/weighbridge.js`, `lib/routes/weighbridge.js`, `scripts/weighbridge-bridge.js`, `ui-src/app/10-weighbridge-history.js` | `weighbridge.test.js` |
 | امنیت/نشست/ورود | `lib/security.js`, `lib/http.js`, `lib/routes/auth.js` | `security-*`, `session-*` |
 | ظاهر/CSS/ریسپانسیو | `public/compatibility.css` (بلوک نسخه‌دار) + لایه‌های `theme/design/mobile/bt-table` | تست‌های `*-browser.test.js`, `ui-alignment-*` |
-| نسخه/انتشار | `RELEASE_VERSION.txt`, `RELEASE-<ver>-fa.md`, `CHANGELOG.md`, `public/index.html`, `windows-installer/*`, `SHA256SUMS.txt` | `tests/release-version.test.js` + `update-checksums.py` |
+| نسخه/انتشار | فقط `RELEASE_VERSION.txt` دستی؛ بقیه با `node scripts/version.js [--bump patch]` | `scripts/version.js --check` + `tests/version-single-source.test.js` + `update-checksums.py` |
 | بکاپ/بازیابی | `lib/auto-backup.js`, `lib/encrypted-backup.js`, `lib/routes/backups.js`, `scripts/*` | `tests/unit-reports-backups.test.js`, `store-stock-backup.test.js` |
 
 **قواعد طلایی برای هر اصلاح:**

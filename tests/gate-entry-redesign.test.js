@@ -2,6 +2,7 @@
 /* v37.33.0 — منوی مستقل «در انتظار اقدام فروش» + بازطراحی فشردهٔ فرم ثبت ورود نگهبانی */
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
@@ -61,8 +62,8 @@ test('compact horizontal layout and 3D plate styles are in place',()=>{
 });
 
 test('updated assets are cache-busted for the current bundle',()=>{
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
-  assert.match(html,/app\.js\?v=37\.50\.0/);
-  assert.match(html,/ui2\.js\?v=37\.50\.0/);
-  assert.match(html,/dispatch-ui\.js\?v=37\.50\.0/);
+  assertPinned(html,'theme.css');
+  assertPinned(html,'app.js');
+  assertPinned(html,'ui2.js');
+  assertPinned(html,'dispatch-ui.js');
 });

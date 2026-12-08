@@ -1,5 +1,6 @@
 'use strict';
 const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
 const ui=read('public/ui2.js'),app=read('public/app.js'),driver=read('public/dispatch-ui.js'),gate=read('lib/routes/dispatch.js');
 test('store register and delivery are separate; delivery has exactly two requested states',()=>{
@@ -23,7 +24,7 @@ test('driver cartable has four ordered state tabs and store customer name box be
  assert.match(paint,/data-dsp-driver-tab/);
  assert.match(driver,/dsp-store-customer-box/);
  assert.match(driver,/نام مشتری/);
- assert.match(read('public/index.html'),/dispatch-ui\.js\?v=37\.50\.0/);
+ assertPinned(read('public/index.html'),'dispatch-ui.js');
  assert.match(driver,/function dspCustomer\(o\).*o\.orderType==='STORE'.*o\.storeName/);
 });
 test('transport history detail expansion stays inside the order card and scrolls long item tables',()=>{

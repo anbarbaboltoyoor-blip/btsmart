@@ -15,8 +15,9 @@ test('public release version, installer, UI and release notes stay in sync', () 
   assert.match(appZipUrl[1], /^https:\/\/drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]+$/);
   assert.ok(read('docs/deployment-windows-server-2025.md').includes(appZipUrl[1]), 'deployment guide must use the installer bootstrap URL');
   assert.ok(read(`RELEASE-${version}-fa.md`).includes(appZipUrl[1]), 'release notes must use the installer bootstrap URL');
-  assert.equal(read('VERSION.txt').trim(), '37.6.0');
-  assert.equal(JSON.parse(read('package.json')).version, '37.6.0');
+  // نسخه‌بندی یکپارچه: VERSION.txt فقط آینهٔ همان منبع یکتاست، نه هویت دوم.
+  assert.equal(read('VERSION.txt').trim(), version);
+  assert.equal(JSON.parse(read('package.json')).version, version);
   assert.ok(installer.includes(`Babol Toyor ${version} - Windows Server`));
   assert.ok(read('public/index.html').includes(`id="releaseVersion" dir="ltr">${version}</span>`));
   assert.ok(read('CHANGELOG.md').includes(`نسخهٔ انتشار ${version}`));

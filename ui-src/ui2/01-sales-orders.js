@@ -4,7 +4,7 @@
    با طراحی جدید جایگزین می‌کند. همه‌ی شناسه‌ها و data-actionهایی که
    منطق برنامه به آن‌ها وابسته است، حفظ شده‌اند.
    ================================================================ */
-window.BT_UI_BUILD='37.7.4';
+window.BT_UI_BUILD='1.1.35';
 
 /* ---------- کمکی ---------- */
 /* fallback plateViewHtml for ui2 — will be overridden by app.js if loaded */

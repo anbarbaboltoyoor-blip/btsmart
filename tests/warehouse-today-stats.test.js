@@ -4,6 +4,7 @@ process.env.BT_EXPERIMENTAL_TRANSPORT_WORKFLOW='0';
 /* v37.33.0 — کارت «سفارشات ورودی امروز» در داشبورد انبار: آمار زندهٔ سمت سرور + نمایش داشبورد */
 const {test, before, after}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const {spawn}=require('node:child_process');
 const fs=require('node:fs');
 const os=require('node:os');
@@ -56,8 +57,8 @@ test('UI: داشبورد انبار بخش سفارشات ورودی امروز 
   assert.match(css,/\.wh-dash-live\{/);
   assert.match(css,/\.wh-dash-prod\{/);
   assert.match(css,/#modal \.wh-dash-table\{/, 'جدول همهٔ محصولات در مودال نیز سبک ثابت دارد');
-  assert.match(html,/app\.js\?v=37\.50\.0/);
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
+  assertPinned(html,'app.js');
+  assertPinned(html,'theme.css');
 });
 
 test('API: آمار امروز انبار — ورودی امروز با هر وضعیت نهایی، به تفکیک محصول و واحد؛ لغوشده‌ها حذف',async()=>{

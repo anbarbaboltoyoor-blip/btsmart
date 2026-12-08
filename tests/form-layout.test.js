@@ -1,14 +1,15 @@
 'use strict';
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
 const css=read('public/form-layout.css');
 test('form layout and final compatibility stylesheet are ordered and served through the static allowlist',()=>{
  const html=read('public/index.html');
- assert(html.indexOf('/form-layout.css?v=37.3.18')>html.indexOf('/theme.css'));
- assert(html.indexOf('/compatibility.css?v=37.50.0')>html.indexOf('/form-layout.css'));
+ assert(html.indexOf(pin('form-layout.css'))>html.indexOf('/theme.css'));
+ assert(html.indexOf(pin('compatibility.css'))>html.indexOf(pin('form-layout.css')));
  assert.match(read('lib/http.js'),/'\/compatibility\.css'/);
  assert.match(read('lib/http.js'), /'\/form-layout\.css': \{ file: 'form-layout\.css', type: 'text\/css; charset=utf-8'/);
 });

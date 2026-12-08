@@ -1,5 +1,6 @@
 'use strict';
 const {test}=require('node:test');const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
 const app=read('public/app.js'),ui=read('public/ui2.js'),css=read('public/invoice-compact.css'),tableCss=read('public/compatibility.css');
@@ -38,8 +39,8 @@ test('compact invoice preview and print share a served stylesheet; no sales appr
  assert.doesNotMatch(invoice,/inv38-sales-sign|تأیید واحد فروش|inv38-cust-under/);
   assert.match(invoice,/شماره سفارش[\s\S]*?o\.orderNo/);
   assert.doesNotMatch(invoice,/کد سریع|quickCode/,'کد سریع محصول نباید در پیش‌نمایش یا چاپ فاکتور باشد');
- assert.match(read('public/index.html'),/href="\/invoice-compact\.css\?v=37\.3\.27"/);
- assert.match(read('public/invoice-print.html'),/href="\/invoice-compact\.css\?v=37\.3\.27"/);
+ assertPinned(read('public/index.html'),'invoice-compact.css');
+ assertPinned(read('public/invoice-print.html'),'invoice-compact.css');
  assert.match(ui.slice(ui.indexOf('async function printInvoice(id,run)')),/openInvoicePrint/);
  assert.match(read('lib/http.js'),/'\/invoice-compact\.css': \{ file: 'invoice-compact\.css'/);
  assert.match(css,/\.inv38-bottom \{[\s\S]*?direction:rtl/);

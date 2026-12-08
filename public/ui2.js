@@ -4,7 +4,7 @@
    با طراحی جدید جایگزین می‌کند. همه‌ی شناسه‌ها و data-actionهایی که
    منطق برنامه به آن‌ها وابسته است، حفظ شده‌اند.
    ================================================================ */
-window.BT_UI_BUILD='37.7.4';
+window.BT_UI_BUILD='1.1.35';
 
 /* ---------- کمکی ---------- */
 /* fallback plateViewHtml for ui2 — will be overridden by app.js if loaded */
@@ -1828,7 +1828,7 @@ async function whTransportHandover(button,id,run,token,merge=false,printOptions=
 function whPrintDocument(doc,run,merge,printOptions={}){
   doc={...doc,_printGeneralNotes:printOptions};
   const body=run?whStoreDocument(doc,true,merge===undefined?true:merge):whDeliveredDocument(doc,true,!!merge);
-  const started=BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/warehouse-document.css?v=37.50.7"><title>سند انبار ${esc(fa(doc.warehouseDocumentNo||'—'))}</title><style>body{margin:0;padding:0;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:12mm}</style></head><body>${body}<script src="/print-ready.js"><\/script></body></html>`));
+  const started=BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/warehouse-document.css?v=1.1.35"><title>سند انبار ${esc(fa(doc.warehouseDocumentNo||'—'))}</title><style>body{margin:0;padding:0;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:12mm}</style></head><body>${body}<script src="/print-ready.js"><\/script></body></html>`));
   if(!started)throw new Error('چاپ قبلی هنوز در حال آماده‌سازی است؛ سند را از جزئیات دوباره چاپ کنید.');
 }
 async function whDeliveredPrint(id,merge=false,printOptions={}){
@@ -2842,7 +2842,7 @@ async function transportWeightReview(id){
  }catch(err){toast(err.message);}
 }
 async function transportDraftPrint(id,savedPrintNotes){
- try{const data=await api('/api/sales/transport-invoices/'+encodeURIComponent(id)),state=savedPrintNotes||await salesPrintNotesGet(id,'invoice');return BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/invoice-compact.css?v=37.3.27"><title>فاکتور ${esc(fa(data.invoice.invoiceNumber))}</title><style>body{margin:0;padding:12mm;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:0}</style></head><body>${transportDraftInvoiceHtml(data,data.invoice,state)}<script src="/print-ready.js"><\/script></body></html>`));}catch(e){toast(e.message);return false;}
+ try{const data=await api('/api/sales/transport-invoices/'+encodeURIComponent(id)),state=savedPrintNotes||await salesPrintNotesGet(id,'invoice');return BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/invoice-compact.css?v=1.1.35"><title>فاکتور ${esc(fa(data.invoice.invoiceNumber))}</title><style>body{margin:0;padding:12mm;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:0}</style></head><body>${transportDraftInvoiceHtml(data,data.invoice,state)}<script src="/print-ready.js"><\/script></body></html>`));}catch(e){toast(e.message);return false;}
 }
 // Shipment note layout follows the customer-approved editable form; it is
 // deliberately separate from the distribution invoice layout.
@@ -2874,7 +2874,7 @@ async function transportShipmentNotePrint(id,options={}){
   const printNotes=options.printNotes||await salesPrintNotesGet(id,'shipment');
   const {printNotes:ignoredPrintNotes,...frameOptions}=options;
   if(!order?.transportInvoice||!order.transportHandovers?.['0']?.document)throw Error('برگه ارسال پس از صدور فاکتور و ثبت سند انبار در دسترس است.');
-  const requested=BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/invoice-compact.css?v=37.3.27"><title>برگه ارسال ${esc(fa(order.orderNo||'—'))}</title><style>body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:12mm}</style></head><body>${transportShipmentNoteHtml(order,printNotes)}<script src="/print-ready.js"><\/script></body></html>`),frameOptions);
+  const requested=BTPrintFrame.html(BTPrintDigits.documentHtml(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/invoice-compact.css?v=1.1.35"><title>برگه ارسال ${esc(fa(order.orderNo||'—'))}</title><style>body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif}@page{size:A4;margin:12mm}</style></head><body>${transportShipmentNoteHtml(order,printNotes)}<script src="/print-ready.js"><\/script></body></html>`),frameOptions);
   if(requested)void transportShipmentNoteMarkPrinted(id);
   return requested;
  }catch(e){toast(e.message);return false;}

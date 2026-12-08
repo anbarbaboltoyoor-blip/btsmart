@@ -2,6 +2,7 @@
 /* v37.33.0 — نوار قرمز سمت راست با طرح گرافیکی صفحهٔ ورود/بنر داشبورد */
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
@@ -33,8 +34,8 @@ test('clock and menu items turn glassy while nav contract stays intact',()=>{
   assert.match(app,/function renderNav\(\)/);
   assert.match(app,/\['incoming','ورودی','inbox','warehouseIncomingRegular'\]/);
   assert.match(css,/prefers-reduced-motion:reduce\)\{[^}]*rail-logo\.logo-frame\{animation:none/);
-  assert.match(html,/app\.js\?v=37\.50\.0/);
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
+  assertPinned(html,'app.js');
+  assertPinned(html,'theme.css');
 });
 
 test('narrow rail scales the decorations down instead of breaking layout',()=>{

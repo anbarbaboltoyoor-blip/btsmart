@@ -69,9 +69,10 @@ test('صفحه اصلی با Security Headers و بدون Inline Script سرو �
 test('لایه‌های CSS واکنش‌گرایی از allowlist استاتیک با content-type صحیح سرو می‌شوند', async () => {
   const page = await call('GET', '/');
   assert.equal(page.status, 200);
-  assert.match(page.text, /href="\/mobile\.css"/);
-  assert.match(page.text, /href="\/responsive\.css"/);
-  assert.ok(page.text.indexOf('href="/responsive.css"') > page.text.indexOf('href="/transport-resources.css"'));
+  // نسخه‌بندی یکپارچه: هر دارایی محلی با کلید کش نسخه سرو می‌شود.
+  assert.match(page.text, /href="\/mobile\.css\?v=\d+\.\d+\.\d+"/);
+  assert.match(page.text, /href="\/responsive\.css\?v=\d+\.\d+\.\d+"/);
+  assert.ok(page.text.indexOf('href="/responsive.css') > page.text.indexOf('href="/transport-resources.css'));
   const css = await call('GET', '/mobile.css');
   assert.equal(css.status, 200);
   assert.match(css.headers.get('content-type'), /text\/css/);

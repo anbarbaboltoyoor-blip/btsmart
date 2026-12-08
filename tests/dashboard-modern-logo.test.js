@@ -2,6 +2,7 @@
 /* v37.10.0 — داشبورد مدرن همهٔ واحدها، آیکن موضوعی ریل و پک رسمی لوگو */
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const {version:APP_VERSION,pin,assertPinned,assertAllPinned}=require('./helpers/asset-pins');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
@@ -88,7 +89,7 @@ test('management dashboard is branded and lively without data changes',()=>{
   assert.match(css,/\.role-dash-card\{[^}]*border-radius:20px/);
   assert.match(css,/\.role-dash-bar i\{/);
   assert.match(css,/prefers-reduced-motion:reduce\)\{[^}]*btDashIn|prefers-reduced-motion/);
-  assert.match(html,/app\.js\?v=37\.50\.0/);
-  assert.match(html,/ui2\.js\?v=37\.50\.0/);
-  assert.match(html,/theme\.css\?v=37\.48\.3/);
+  assertPinned(html,'app.js');
+  assertPinned(html,'ui2.js');
+  assertPinned(html,'theme.css');
 });
