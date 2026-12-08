@@ -1825,3 +1825,53 @@
 #appView #content [data-issued-error]{color:#b3132a;font-weight:700}
 @media(max-width:850px){#appView #content .sales-issued-filter{grid-template-columns:repeat(2,minmax(0,1fr))}#appView #content .sales-issued-query{grid-column:1/-1}#appView #content .sales-issued-actions{grid-column:1/-1}}
 @media(max-width:440px){#appView #content .sales-issued-filter{grid-template-columns:minmax(0,1fr)}#appView #content .sales-issued-query,#appView #content .sales-issued-actions{grid-column:auto}}
+
+/* ویرایش ۱.۱.۳۵ — بازبینی ظاهری: خوانایی متن‌های کم‌رنگ و اندازهٔ هدف‌های لمسی */
+#appView .role-dash-foot-live{color:#5b6472}
+#appView .dbc-track em{color:#5b6472}
+#appView .wh-dash-updated{color:#5b6472}
+#appView .wh-dash-product-link,#appView .wh-dash-product-name{display:inline-flex;align-items:center;gap:6px;min-height:32px}
+#appView .coll-toggle{min-height:32px}
+@media(max-width:1024px){
+ #appView .btn{min-height:40px}
+ #appView .wh-dash-product-link{min-height:40px}
+ #appView .dbc-range{min-height:40px}
+ #appView .sd-line-del{width:40px;height:40px}
+ #appView .rail-toggle-btn{width:44px;height:44px}
+}
+@media(max-width:640px){
+ #appView select{min-height:44px}
+ #appView .rail-toggle-btn{width:44px;height:44px}
+}
+
+/* ویرایش ۱.۱.۳۵ — توکن متن کم‌رنگ تیره‌تر (کنتراست روی سطح خاکستری هم ≥۴٫۵:۱) */
+:root{--bt-muted:#5f6875}
+@media(max-width:1024px){#appView .btn{min-height:40px!important}}
+@media(max-width:640px){
+ #appView .rail-toggle-btn{width:44px!important;height:44px!important}
+ #appView input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),#appView select,#appView textarea{min-height:44px}
+}
+
+/* ویرایش ۱.۱.۳۵ — رفع متن‌های کم‌رنگ باقی‌مانده (بازبینی کنتراست ۸۶ نما) */
+#appView .role-dash-foot b{color:#5f6875}
+#appView .field small,#appView label small{color:#5f6875}
+#appView .sd-note-foot span{color:#5f6875}
+#appView .form-helper-v32{color:#5f6875}
+#appView .sales-section-title-v25 p{color:#5f6875}
+#appView .sales-section-count span{color:#5f6875}
+
+/* هدف لمسی ۴۴px در موبایل برای همهٔ کنترل‌ها */
+@media(max-width:640px){
+ #appView .btn,#appView .dbc-range,#appView .wh-dash-product-link,#appView .coll-toggle{min-height:44px!important}
+ #appView .sd-line-del{width:44px!important;height:44px!important;min-height:44px!important}
+ #appView select,#appView input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),#appView textarea{min-height:44px!important}
+}
+
+/* ویرایش ۱.۱.۳۵ — تکمیل هدف‌های لمسی موبایل (ارتفاع پوستهٔ فیلد و تب‌های کارتابل) */
+#appView .field small,#appView label small{color:#5f6875!important}
+@media(max-width:640px){
+ #appView{--fx-h:44px}
+ #appView .input-shell{min-height:44px!important}
+ #appView .input-shell>input,#appView .input-shell>select{min-height:40px!important}
+ #appView .cartable-section-tabs button{min-height:44px!important}
+}

@@ -328,7 +328,7 @@ b4a0554f5ace8a1641bbb29888f079d98f4b5d0d25ebccc3a6a17fc564b513cd  ./public/app.j
 cea98dba58c31f5d95773c711c10b626d0253a7281d7bfa0d9928b9c99650110  ./public/apple-touch-icon.png
 a6d8d15e86125a50bdfbf87b8c46f9b21ecf9f66850ae6a2df9bac1da1779edd  ./public/audit-fa.js
 be873b1aefe086ac344a15d318f1c9a908726e6b2646d0099f8e490dc3a9abb5  ./public/bt-table.css
-a971a69f6cba2182e15fadd09ba23c8b8a2658f9664187d515c74da65b45c242  ./public/compatibility.css
+7bf0032f8faf3c07c338f2c7719d34804d43f32a366826ed547e75cc480ba1e3  ./public/compatibility.css
 d73b57f7f6cc89482eb6ed82d81a2a8cb2c64490a3756689129045506a7d4c11  ./public/connection-status.js
 55616e5ece4a26e88e83387a55db11a2d0103ea75f48da65a2b6927d29ef145f  ./public/customers-ui.js
 bfc78ac56aaa9ebc408124c45007ede9e00fb9fb58ac7083b3d2f22e0ab4dae6  ./public/design.css
