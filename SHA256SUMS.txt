@@ -161,6 +161,11 @@ b17d8b499644ee68ab9b3d4d4f583f69be880e0ea266534c3f8141d8d6b08ab7  ./design/figma
 a361d8e0e18ddc22019db64b239a66b20ce642c34e3585d4f40c26f55bd6d5a0  ./design/figma-kit/artboards/A3-orders-table.svg
 b2b7f581b26be6de4a2bb14b25a4a87fca47fb64e2912a3fd932d19e893c29aa  ./design/figma-kit/artboards/A4-mobile-dashboard.svg
 cbe9a43ce89b967fa8405e1d14fbc97a630c0dd2bb63630addb83dcbd13993f8  ./design/figma-kit/artboards/A5-components.svg
+c99e08e9d8f3019124d2bc49065beffa7acb937c7ef9b3449165a319dae04544  ./design/figma-kit/artboards/preview/A1-login.png
+414d1f432bc83600ddb23aceb488e86369fcb67943d2bbf74892c7bb80b2963c  ./design/figma-kit/artboards/preview/A2-sales-dashboard.png
+abcec61267ca73b044ed0f71f6e92912ab6ea6ef7d540205f5c1c9e28432d245  ./design/figma-kit/artboards/preview/A3-orders-table.png
+7413ac9cf47b6c291ac4a3ab401da51382ab4223c000fa806ff04a1a16337941  ./design/figma-kit/artboards/preview/A4-mobile-dashboard.png
+20d116038e0b5f2a232fd4ec3e96618f572f3ef067b00ccd46b9e7ebe4f312fd  ./design/figma-kit/artboards/preview/A5-components.png
 1101f687c3378c6d3fc71371eb4b5111c3bbc78a40fbd7e61c06c99f62bde40d  ./design/figma-kit/build-captures.js
 7e6658146d73820e4689f9bf4262f87b2d489111632ad3110df2496bd018f96f  ./design/figma-kit/build-svg.js
 84012ec327adde2d36948ab601deea78113f6423bca810bb615cc99f764bad13  ./docs/PROJECT-PROMPT-fa.md
