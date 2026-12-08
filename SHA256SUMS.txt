@@ -154,6 +154,7 @@ f1568b28ff17ec5c429f2070d8fea5bc3f0704879e2a72b4989d2d66bee41737  ./RELEASE_VERS
 a0bd3b3fd14e7b3ef311543c910bfeb861346022e258f3d65474aec2a5b5b4f3  ./assets/logo.png
 d28e23ea143a33ba18508b14074a693639b5abdfffa67b0b903632c47fd8a053  ./deliverables/store-transfer-proposal.xlsx
 596b970e6dd335259c57ceb6bfba4e42a8e440500968d7c879cd937ed588f4fb  ./docs/PROJECT-PROMPT-fa.md
+a856e351b6154f61dea634a3e053799e944dc8b4ecd36f64727919ca9cf15ad5  ./docs/PROJECT-UNDERSTANDING-fa.md
 aff7d2fe3987732d29072543ee37bb76e110ab0b395dd3b597c7b128732cf387  ./docs/audit-persian-fa.md
 a52a48f01b5afb6b13ac6afa80ef02b2ee78106078cacfda480a016f9b9da830  ./docs/business-day-fa.md
 565c218885c83166612ad74b0ccffe6a33c55e4fdd115ddb60ceb412e530a038  ./docs/cancellation-workflows-fa.md
