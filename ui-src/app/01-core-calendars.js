@@ -746,3 +746,16 @@ document.addEventListener('click', (e)=>{
   }
 });
 
+/* v1.1.35 — نسخهٔ پایین صفحهٔ ورود هم‌خوان با بقیهٔ سامانه با ارقام فارسی نمایش داده می‌شود */
+(function releaseVersionPersianDigits(){
+  const render=()=>{
+    const el=document.getElementById('releaseVersion');
+    if(!el) return;
+    const text=el.textContent||'';
+    if(!/[0-9]/.test(text)) return;
+    el.textContent=text.replace(/[0-9]/g,(d)=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
+  };
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',render,{once:true});
+  else render();
+  window.addEventListener('load',render,{once:true});
+})();

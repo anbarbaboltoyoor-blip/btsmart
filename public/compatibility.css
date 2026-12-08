@@ -3,7 +3,13 @@
 #appView #content{min-width:0}
 #btConnectionState{pointer-events:none;position:fixed;bottom:10px;left:10px;max-width:min(540px,calc(100vw - 84px));padding:10px 14px;border:1px solid #e5b268;background:#fff4dd;color:#744e11;border-radius:8px;z-index:5000;font:13px/1.8 var(--font);box-shadow:0 3px 18px #0002}
 #btConnectionState[hidden]{display:none}
-.bt-sync-state{font-size:12px;color:#687281;padding:8px 0}
+.bt-sync-state{font-size:12px;color:#4f5a66;padding:8px 0;line-height:1.7}
+/* نوار ابزار اعلان‌ها: برچسب‌ها هرگز داخل دکمه نمی‌شکنند و شمارنده یک‌خطی می‌ماند */
+.notification-head{flex-wrap:wrap;row-gap:8px}
+.notification-head>div:first-child{flex:1 1 150px;min-width:0}
+.notification-head>div:first-child span{white-space:nowrap}
+.notification-tools{flex:1 1 auto;justify-content:flex-end}
+.notification-tools .btn{flex:0 0 auto;white-space:nowrap!important}
 /* Main operations reflow; the form width, not the whole display, determines columns. */
 #appView #content .stl-card{container:stl / inline-size}
 #appView #content .stl-footer-scroll{overflow:visible;max-width:100%;min-width:0}
@@ -1758,12 +1764,13 @@
 /* Focus stays within the field's own frame, even beside card borders or in
    clipped table cells. Composite controls keep a single visible focus frame. */
 #appView #content .input-shell:focus-within,#modal .input-shell:focus-within,#loginView .input-shell:focus-within{
-  outline:2px solid #a8172e!important;outline-offset:-3px!important;
-  box-shadow:inset 0 0 0 2px rgba(168,23,46,.24)!important;
+  /* ویرایش ۱.۱.۳۵ — رنگ فوکوس از قرمز خطا جدا شد (خاکستری‌آبی تیره با کنتراست کافی) */
+  outline:2px solid #47536b!important;outline-offset:-3px!important;
+  box-shadow:inset 0 0 0 2px rgba(71,83,107,.16)!important;
 }
 #appView #content :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=range]):not([type=file]):not([type=color]),select,textarea):not(.input-shell *):not(.iran-plate *):not(.wh38-note-box *):not(.wh38-weight *):focus,
 #modal :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=range]):not([type=file]):not([type=color]),select,textarea):not(.input-shell *):not(.iran-plate *):focus{
-  outline:2px solid #a8172e!important;outline-offset:-3px!important;box-shadow:inset 0 0 0 2px rgba(168,23,46,.24)!important;
+  outline:2px solid #47536b!important;outline-offset:-3px!important;box-shadow:inset 0 0 0 2px rgba(71,83,107,.16)!important;
 }
 #appView #content .wh38-weight .wh38-cell-box:focus-within,
 #appView #content .wh38-note-box:focus-within,

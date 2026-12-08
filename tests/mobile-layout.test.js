@@ -45,13 +45,21 @@ test('لایهٔ responsive breakpoint، safe-area، هدف لمسی و ورود
   assert.match(css, /overflow-x:\s*clip/);
 });
 
-test('ناوبری موبایل در یک ستون باریک، با آیکون بالای برچسب‌هاست', () => {
+test('ناوبری زیر ۱۰۲۵px یک کشوی ۳۰۰px است (ریل ۶۸px حذف شد؛ مرجع: compatibility.css)', () => {
   const css = read('public/mobile.css');
+  const compat = read('public/compatibility.css');
   const html = read('public/index.html');
-  assert.match(css, /--mobile-rail-width:\s*calc\(68px \+ env\(safe-area-inset-right, 0px\)\)/);
-  assert.match(css, /#appView #railNav\s*\{[^}]*flex-direction:\s*column/);
-  assert.match(css, /#appView #railNav > button\s*\{[^}]*flex-direction:\s*column/);
-  assert.match(css, /margin-right:\s*var\(--mobile-rail-width\)/);
+  // توکن لمسی می‌ماند، اما هندسهٔ ریل باریک که همیشه بازنویسی می‌شد حذف شده است.
+  assert.match(css, /--mobile-tap-size:\s*44px/);
+  assert.doesNotMatch(css, /\.rail\s*\{\s*position:\s*fixed\s*!important/, 'هندسهٔ ریل باریک باید فقط در compatibility.css باشد');
+  // قرارداد واقعی: کشو از سمت راست باز می‌شود و تا ۳۰۰px عرض دارد.
+  assert.match(compat, /#appView \.rail\{[^}]*width:min\(300px,84vw\)!important/);
+  assert.match(compat, /#appView \.rail\{[^}]*transform:translateX\(106%\)/);
+  assert.match(compat, /#appView\.rail-open \.rail\{transform:translateX\(0\)/);
+  assert.match(compat, /#appView \.rail-toggle-btn\{display:grid!important/);
+  // آیتم‌های کشو افقی‌اند و برچسب کنار آیکون دیده می‌شود (نه آیکون بالای برچسب).
+  assert.match(compat, /#appView \.rail #railNav > button\{[^}]*flex-direction:row!important/);
+  assert.match(compat, /#appView \.rail #railNav \.nav-label\{[^}]*white-space:normal!important/);
   assert.match(html, /class="notification-label"[^>]*>اعلان‌ها</);
   assert.doesNotMatch(read('public/design.css'), /rail:has\(#railNav/);
 });

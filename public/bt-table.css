@@ -511,7 +511,8 @@
  #appView #content .st-registered-table .st-table-actions{justify-content:center}
  #appView #content .st-registered-table .st-table-actions .btn{flex:0 0 auto}
  #appView #content .st-registered-table .st-table-actions .badge{flex:0 0 100%;justify-content:center}
- #appView #content .st-registered-table td[data-label="وضعیت"] .badge{max-width:100%;white-space:normal!important;overflow-wrap:anywhere}
+ #appView #content .st-registered-table td[data-label="وضعیت"] .badge{white-space:nowrap!important}
+@media (max-width:640px){#appView #content .st-registered-table td[data-label="وضعیت"] .badge{max-width:100%;white-space:normal!important;overflow-wrap:anywhere}}
 }
 #appView #content .sr318-table textarea[data-sr-note-item]{width:100%;min-width:0;max-width:100%;box-sizing:border-box;resize:vertical}
 .wh-document-note-control textarea[data-sr-note-general]{width:100%;max-width:100%;box-sizing:border-box}
@@ -522,3 +523,8 @@
  #modal .bt-table.st38-weight-shipment-table th:nth-child(4),#modal .bt-table.st38-weight-shipment-table th:nth-child(5){width:12%}
  #modal .bt-table.st38-weight-shipment-table th:nth-child(6){width:31%}
 }
+
+/* v1.1.35 — [hidden] باید بر display کامپوننت‌ها اولویت داشته باشد؛
+   وگرنه دکمه‌ها و جعبه‌هایی که با hidden پنهان می‌شوند (مثل «بازگشت به ورود عادی»
+   و جعبهٔ پلاک هنگام «بدون وسیله») روی صفحه می‌مانند. */
+[hidden]{display:none!important}

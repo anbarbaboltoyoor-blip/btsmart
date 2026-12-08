@@ -27,7 +27,9 @@ test('rail wears the login/dashboard hero brand treatment',()=>{
 test('clock and menu items turn glassy while nav contract stays intact',()=>{
   assert.match(css,/#appView \.rail-clock\{[^}]*background:linear-gradient\(160deg,rgba\(255,255,255,\.16\),rgba\(255,255,255,\.06\)\)!important/);
   assert.match(css,/#appView \.rail-clock\{[^}]*backdrop-filter:blur\(8px\)/);
-  assert.match(css,/#appView #railNav > button:hover\{[^}]*background:linear-gradient\(160deg,rgba\(255,255,255,\.17\)/);
+  assert.match(css,/#appView #railNav > button:hover:not\(\.active\):not\(\[aria-current="page"\]\)\{[^}]*background:linear-gradient\(160deg,rgba\(255,255,255,\.17\)/);
+  // آیتم فعال پیل سفید است؛ هاور نباید متن سفید را روی آن بگذارد (کنتراست ۱:۱)
+  assert.doesNotMatch(css,/#appView #railNav > button:hover\{[^}]*color:#fff/);
   assert.match(css,/#appView #railNav > button\.active,[^}]*background:linear-gradient\(165deg,#ffffff 0%,#fff1f2 100%\)!important/);
   assert.match(css,/#appView #railNav \.cartable-nav-home\{[^}]*border:1px solid rgba\(255,255,255,\.24\)!important/);
   // قرارداد ناوبری: همان رندرر یکتا با آیکن موضوعی و شمارنده

@@ -186,7 +186,8 @@ function openPasswordModal(forced=false){
   const m=$('#modal');
   m.innerHTML=`<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pwTitle"><div class="modal-head"><strong id="pwTitle">${forced?'تغییر اجباری رمز عبور':'تغییر رمز عبور'}</strong>${forced?'':`<button class="modal-close" data-action="close-modal" aria-label="بستن">${icon('close',18)}</button>`}</div><div class="modal-body"><form id="pwForm" class="auth-form" autocomplete="off">${forced?'<p class="form-hint">برای امنیت حساب، پیش از ادامه باید رمز عبور خود را تغییر دهید.</p>':''}<div class="field"><label for="pwCurrent">رمز عبور فعلی</label><input id="pwCurrent" name="currentPassword" type="password" autocomplete="current-password" required></div><div class="field"><label for="pwNew">رمز عبور جدید</label><input id="pwNew" name="newPassword" type="password" autocomplete="new-password" minlength="8" required></div><div class="field"><label for="pwConfirm">تکرار رمز جدید</label><input id="pwConfirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required></div><p class="form-hint">حداقل ۸ کاراکتر، شامل حرف انگلیسی و عدد.</p><div id="pwMsg" class="form-error" role="alert"></div><button class="btn btn-primary btn-lg btn-full" type="submit">ذخیره رمز جدید</button></form></div></div>`;
   m.classList.add('open');
-  setTimeout(()=>$('#pwCurrent')?.focus(),0);
+  /* فوکوس خودکار فقط با ماوس/ترک‌پد؛ روی لمسی هم کیبورد را باز می‌کند و هم فیلد را شبیه خطا نشان می‌دهد */
+  if(!window.matchMedia||window.matchMedia('(pointer:fine)').matches)setTimeout(()=>$('#pwCurrent')?.focus(),0);
 }
 document.addEventListener('submit',async e=>{
   if(e.target.id!=='pwForm') return;
