@@ -33,3 +33,6 @@ deliverables/BabolToyor-User-Guide-*.zip
 
 # Local visual review; keep the tracked transfer spreadsheet in releases.
 deliverables/transfer-header-preview.png
+
+# Design kit captures (vector/raster snapshots of the running app, regenerable)
+design/figma-kit/captures/

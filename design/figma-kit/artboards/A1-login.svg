@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" direction="rtl">
+<title>ورود — ۱۴۴۰×۹۰۰</title>
+<defs>
+  <linearGradient id="railGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b40f23"/><stop offset="1" stop-color="#7d0918"/>
+  </linearGradient>
+  <linearGradient id="loginBg" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#b40f23"/><stop offset="1" stop-color="#8d0b1b"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1440" height="900" fill="url(#loginBg)"/>
+<circle cx="120" cy="120" r="210" fill="#fff" opacity="0.04"/>
+<circle cx="1290" cy="470" r="190" fill="#fff" opacity="0.05"/>
+<circle cx="300" cy="840" r="150" fill="#fff" opacity="0.04"/>
+<g id="brand-block" data-name="نشان و عنوان">
+<circle cx="720" cy="98" r="44" fill="#ffffff"/>
+<circle cx="720" cy="98" r="36" fill="#b40f23"/>
+<text x="720" y="110" font-family="Vazirmatn, Tahoma, sans-serif" font-size="38" font-weight="800" fill="#fff" text-anchor="middle" direction="rtl">ب</text>
+<text x="720" y="186" font-family="Vazirmatn, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">کشتارگاه صنعتی بابل طیور</text>
+<rect x="620" y="208" width="200" height="30" rx="15" fill="#ffffff" opacity="0.16"/>
+<text x="710" y="228" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl">سامانهٔ یکپارچهٔ عملیات</text>
+<circle cx="802" cy="223" r="4" fill="#3ddc97"/>
+</g>
+<g id="login-card" data-name="کارت ورود">
+<rect x="506" y="296" width="428" height="400" rx="20" fill="#ffffff" stroke="#ffffff" stroke-width="1" opacity="0.13"/>
+<text x="910" y="344" font-family="Vazirmatn, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="start" direction="rtl">خوش آمدید</text>
+<text x="910" y="374" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start" direction="rtl" opacity="0.9">برای ورود، حساب کاربری واحد خود را وارد کنید.</text>
+<text x="910" y="424" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="start" direction="rtl">نام کاربری</text>
+<rect x="534" y="436" width="372" height="50" rx="12" fill="#ffffff"/>
+<g><circle cx="880" cy="458.025" r="2.72" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/><path d="M874.9 466.27 q0 -4.675000000000001 5.1 -4.675000000000001 q5.1 0 5.1 4.675000000000001" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="858" y="467" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">نام کاربری</text>
+<text x="910" y="506" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="start" direction="rtl">رمز عبور</text>
+<rect x="534" y="518" width="372" height="50" rx="12" fill="#ffffff"/>
+<g><rect x="875.325" y="542.575" width="9.350000000000001" height="6.800000000000001" rx="1.53" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/><path d="M877.28 542.575 L877.28 539.43 q2.72 -3.57 5.44 0 L882.72 542.575" fill="none" stroke="#9aa1ac" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="856" y="549" font-family="Vazirmatn, Tahoma, sans-serif" font-size="13" font-weight="400" fill="#9aa1ac" text-anchor="start" direction="rtl">رمز عبور</text>
+<g><rect x="555.875" y="542.625" width="8.25" height="6" rx="1.3499999999999999" fill="none" stroke="#9d0c1e" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/><path d="M557.6 542.625 L557.6 539.85 q2.4 -3.15 4.8 0 L562.4 542.625" fill="none" stroke="#9d0c1e" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="534" y="602" width="372" height="50" rx="12" fill="#ffffff"/>
+<text x="736" y="634" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">ورود</text>
+<text x="694" y="634" font-family="Vazirmatn, Tahoma, sans-serif" font-size="15" font-weight="700" fill="#b40f23" text-anchor="middle" direction="rtl">←</text>
+</g>
+<g id="login-footer" data-name="پانویس نسخه">
+<rect x="570" y="846" width="300" height="32" rx="16" fill="#ffffff" opacity="0.14"/>
+<text x="720" y="866" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12" font-weight="400" fill="#fff" text-anchor="middle" direction="rtl">تهیه شده توسط واحد انفورماتیک بابل طیور • نسخهٔ ۱.۱.۳۵</text>
+</g>
+</svg>
